@@ -1,0 +1,628 @@
+{
+ "source": "refs/ref7.mp4",
+ "model": "base.en",
+ "duration": 90.0005625,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.8,
+   "text": "your anchor to feeling like you're at home.",
+   "words": [
+    {
+     "w": "your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "anchor",
+     "start": 0.14,
+     "end": 0.52
+    },
+    {
+     "w": "to",
+     "start": 0.52,
+     "end": 1.32
+    },
+    {
+     "w": "feeling",
+     "start": 1.32,
+     "end": 1.96
+    },
+    {
+     "w": "like",
+     "start": 1.96,
+     "end": 2.3
+    },
+    {
+     "w": "you're",
+     "start": 2.3,
+     "end": 2.5
+    },
+    {
+     "w": "at",
+     "start": 2.5,
+     "end": 2.64
+    },
+    {
+     "w": "home.",
+     "start": 2.64,
+     "end": 2.8
+    }
+   ]
+  },
+  {
+   "start": 4.95,
+   "end": 9.07,
+   "text": "I have a few things from home that remind me of some of my family and loved ones and I",
+   "words": [
+    {
+     "w": "I",
+     "start": 4.95,
+     "end": 5.15
+    },
+    {
+     "w": "have",
+     "start": 5.15,
+     "end": 5.25
+    },
+    {
+     "w": "a",
+     "start": 5.25,
+     "end": 5.35
+    },
+    {
+     "w": "few",
+     "start": 5.35,
+     "end": 5.45
+    },
+    {
+     "w": "things",
+     "start": 5.45,
+     "end": 5.67
+    },
+    {
+     "w": "from",
+     "start": 5.67,
+     "end": 5.87
+    },
+    {
+     "w": "home",
+     "start": 5.87,
+     "end": 6.11
+    },
+    {
+     "w": "that",
+     "start": 6.11,
+     "end": 6.31
+    },
+    {
+     "w": "remind",
+     "start": 6.31,
+     "end": 6.49
+    },
+    {
+     "w": "me",
+     "start": 6.49,
+     "end": 6.89
+    },
+    {
+     "w": "of",
+     "start": 6.89,
+     "end": 7.03
+    },
+    {
+     "w": "some",
+     "start": 7.03,
+     "end": 7.19
+    },
+    {
+     "w": "of",
+     "start": 7.19,
+     "end": 7.33
+    },
+    {
+     "w": "my",
+     "start": 7.33,
+     "end": 7.43
+    },
+    {
+     "w": "family",
+     "start": 7.43,
+     "end": 7.73
+    },
+    {
+     "w": "and",
+     "start": 7.73,
+     "end": 8.15
+    },
+    {
+     "w": "loved",
+     "start": 8.15,
+     "end": 8.37
+    },
+    {
+     "w": "ones",
+     "start": 8.37,
+     "end": 8.67
+    },
+    {
+     "w": "and",
+     "start": 8.67,
+     "end": 8.97
+    },
+    {
+     "w": "I",
+     "start": 8.97,
+     "end": 9.07
+    }
+   ]
+  },
+  {
+   "start": 9.07,
+   "end": 13.17,
+   "text": "have some significant items from places that I'm affiliated with as well.",
+   "words": [
+    {
+     "w": "have",
+     "start": 9.07,
+     "end": 9.25
+    },
+    {
+     "w": "some",
+     "start": 9.25,
+     "end": 9.45
+    },
+    {
+     "w": "significant",
+     "start": 9.45,
+     "end": 9.89
+    },
+    {
+     "w": "items",
+     "start": 9.89,
+     "end": 10.39
+    },
+    {
+     "w": "from",
+     "start": 10.39,
+     "end": 10.77
+    },
+    {
+     "w": "places",
+     "start": 10.77,
+     "end": 11.09
+    },
+    {
+     "w": "that",
+     "start": 11.09,
+     "end": 11.35
+    },
+    {
+     "w": "I'm",
+     "start": 11.35,
+     "end": 11.43
+    },
+    {
+     "w": "affiliated",
+     "start": 11.43,
+     "end": 11.69
+    },
+    {
+     "w": "with",
+     "start": 11.69,
+     "end": 12.81
+    },
+    {
+     "w": "as",
+     "start": 12.81,
+     "end": 12.97
+    },
+    {
+     "w": "well.",
+     "start": 12.97,
+     "end": 13.17
+    }
+   ]
+  },
+  {
+   "start": 13.61,
+   "end": 17.61,
+   "text": "There is definitely a Scripps Institution of Ocean.................................... as well as some other items",
+   "words": [
+    {
+     "w": "There",
+     "start": 13.61,
+     "end": 13.81
+    },
+    {
+     "w": "is",
+     "start": 13.81,
+     "end": 13.97
+    },
+    {
+     "w": "definitely",
+     "start": 13.97,
+     "end": 14.29
+    },
+    {
+     "w": "a",
+     "start": 14.29,
+     "end": 14.59
+    },
+    {
+     "w": "Scripps",
+     "start": 14.59,
+     "end": 14.93
+    },
+    {
+     "w": "Institution",
+     "start": 14.93,
+     "end": 15.03
+    },
+    {
+     "w": "of",
+     "start": 15.03,
+     "end": 15.05
+    },
+    {
+     "w": "Ocean....................................",
+     "start": 15.05,
+     "end": 16.59
+    },
+    {
+     "w": "as",
+     "start": 16.59,
+     "end": 16.59
+    },
+    {
+     "w": "well",
+     "start": 16.59,
+     "end": 16.91
+    },
+    {
+     "w": "as",
+     "start": 16.91,
+     "end": 17.09
+    },
+    {
+     "w": "some",
+     "start": 17.09,
+     "end": 17.21
+    },
+    {
+     "w": "other",
+     "start": 17.21,
+     "end": 17.41
+    },
+    {
+     "w": "items",
+     "start": 17.41,
+     "end": 17.61
+    }
+   ]
+  },
+  {
+   "start": 17.61,
+   "end": 18.43,
+   "text": "from San Diego.",
+   "words": [
+    {
+     "w": "from",
+     "start": 17.61,
+     "end": 17.91
+    },
+    {
+     "w": "San",
+     "start": 17.91,
+     "end": 18.11
+    },
+    {
+     "w": "Diego.",
+     "start": 18.11,
+     "end": 18.43
+    }
+   ]
+  },
+  {
+   "start": 18.69,
+   "end": 20.05,
+   "text": "So stay tuned to look out for those.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.69,
+     "end": 18.77
+    },
+    {
+     "w": "stay",
+     "start": 18.77,
+     "end": 18.97
+    },
+    {
+     "w": "tuned",
+     "start": 18.97,
+     "end": 19.31
+    },
+    {
+     "w": "to",
+     "start": 19.31,
+     "end": 19.41
+    },
+    {
+     "w": "look",
+     "start": 19.41,
+     "end": 19.53
+    },
+    {
+     "w": "out",
+     "start": 19.53,
+     "end": 19.67
+    },
+    {
+     "w": "for",
+     "start": 19.67,
+     "end": 19.83
+    },
+    {
+     "w": "those.",
+     "start": 19.83,
+     "end": 20.05
+    }
+   ]
+  },
+  {
+   "start": 25.25,
+   "end": 25.61,
+   "text": "About it.",
+   "words": [
+    {
+     "w": "About",
+     "start": 25.25,
+     "end": 25.47
+    },
+    {
+     "w": "it.",
+     "start": 25.47,
+     "end": 25.61
+    }
+   ]
+  },
+  {
+   "start": 25.99,
+   "end": 30.35,
+   "text": "Congratulations on your upcoming trip on the 25th and hopefully we'll be able to talk",
+   "words": [
+    {
+     "w": "Congratulations",
+     "start": 25.99,
+     "end": 26.39
+    },
+    {
+     "w": "on",
+     "start": 26.39,
+     "end": 27.07
+    },
+    {
+     "w": "your",
+     "start": 27.07,
+     "end": 27.23
+    },
+    {
+     "w": "upcoming",
+     "start": 27.23,
+     "end": 27.49
+    },
+    {
+     "w": "trip",
+     "start": 27.49,
+     "end": 27.83
+    },
+    {
+     "w": "on",
+     "start": 27.83,
+     "end": 28.01
+    },
+    {
+     "w": "the",
+     "start": 28.01,
+     "end": 28.11
+    },
+    {
+     "w": "25th",
+     "start": 28.11,
+     "end": 28.83
+    },
+    {
+     "w": "and",
+     "start": 28.83,
+     "end": 29.13
+    },
+    {
+     "w": "hopefully",
+     "start": 29.13,
+     "end": 29.37
+    },
+    {
+     "w": "we'll",
+     "start": 29.37,
+     "end": 29.75
+    },
+    {
+     "w": "be",
+     "start": 29.75,
+     "end": 29.85
+    },
+    {
+     "w": "able",
+     "start": 29.85,
+     "end": 29.99
+    },
+    {
+     "w": "to",
+     "start": 29.99,
+     "end": 30.15
+    },
+    {
+     "w": "talk",
+     "start": 30.15,
+     "end": 30.35
+    }
+   ]
+  },
+  {
+   "start": 30.35,
+   "end": 32.73,
+   "text": "to you again perhaps when you're on the space station.",
+   "words": [
+    {
+     "w": "to",
+     "start": 30.35,
+     "end": 30.51
+    },
+    {
+     "w": "you",
+     "start": 30.51,
+     "end": 30.59
+    },
+    {
+     "w": "again",
+     "start": 30.59,
+     "end": 30.89
+    },
+    {
+     "w": "perhaps",
+     "start": 30.89,
+     "end": 31.17
+    },
+    {
+     "w": "when",
+     "start": 31.17,
+     "end": 31.53
+    },
+    {
+     "w": "you're",
+     "start": 31.53,
+     "end": 31.83
+    },
+    {
+     "w": "on",
+     "start": 31.83,
+     "end": 32.01
+    },
+    {
+     "w": "the",
+     "start": 32.01,
+     "end": 32.15
+    },
+    {
+     "w": "space",
+     "start": 32.15,
+     "end": 32.33
+    },
+    {
+     "w": "station.",
+     "start": 32.33,
+     "end": 32.73
+    }
+   ]
+  },
+  {
+   "start": 32.73,
+   "end": 33.41,
+   "text": "Have a great trip.",
+   "words": [
+    {
+     "w": "Have",
+     "start": 32.73,
+     "end": 32.91
+    },
+    {
+     "w": "a",
+     "start": 32.91,
+     "end": 33.01
+    },
+    {
+     "w": "great",
+     "start": 33.01,
+     "end": 33.17
+    },
+    {
+     "w": "trip.",
+     "start": 33.17,
+     "end": 33.41
+    }
+   ]
+  },
+  {
+   "start": 34.25,
+   "end": 35.41,
+   "text": "That would be wonderful.",
+   "words": [
+    {
+     "w": "That",
+     "start": 34.25,
+     "end": 34.65
+    },
+    {
+     "w": "would",
+     "start": 34.65,
+     "end": 35.05
+    },
+    {
+     "w": "be",
+     "start": 35.05,
+     "end": 35.13
+    },
+    {
+     "w": "wonderful.",
+     "start": 35.13,
+     "end": 35.41
+    }
+   ]
+  },
+  {
+   "start": 35.41,
+   "end": 36.25,
+   "text": "Thank you very much.",
+   "words": [
+    {
+     "w": "Thank",
+     "start": 35.41,
+     "end": 35.73
+    },
+    {
+     "w": "you",
+     "start": 35.73,
+     "end": 35.87
+    },
+    {
+     "w": "very",
+     "start": 35.87,
+     "end": 35.93
+    },
+    {
+     "w": "much.",
+     "start": 35.93,
+     "end": 36.25
+    }
+   ]
+  },
+  {
+   "start": 67.54,
+   "end": 68.08,
+   "text": "Thank you.",
+   "words": [
+    {
+     "w": "Thank",
+     "start": 67.54,
+     "end": 67.9
+    },
+    {
+     "w": "you.",
+     "start": 67.9,
+     "end": 68.08
+    }
+   ]
+  }
+ ]
+}

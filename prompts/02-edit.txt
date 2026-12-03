@@ -1,0 +1,5 @@
+Using profile/creator-profile.json, build tools/edit.py and edit raw/meir.mp4 into a short called `meir-short`. 
+
+What I want: a vertical 1080x1920 (9:16) video of about 45 to 60 seconds that keeps her best answer, with the dead air and filler words ("um", "uh") taken out, pauses shortened to the target from the profile, word-timed captions burned in (readable, bottom third, a few words at a time, paced from the profile), and loudness normalised to the profile's target. Use words/meir.json for timing; cut on word boundaries, never mid-word, and leave a few frames of breathing room. Crop to the middle of the frame for vertical, since she is centred. 
+
+Run `python3 tools/edit.py meir-short` so it writes edits/meir-short/render.mp4, edl.json (every kept range with source times, and every cut with its reason) and report.md (before/after duration, pauses removed, measured loudness of the render via ffmpeg, and caption count). Then check the render yourself: ffprobe its size, duration and fps, extract three frames with ffmpeg to edits/meir-short/frames/ and tell me what is on them. Fix anything that is wrong.

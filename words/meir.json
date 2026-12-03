@@ -1,0 +1,2594 @@
+{
+ "source": "raw/meir.mp4",
+ "model": "base.en",
+ "duration": 150.0009375,
+ "segments": [
+  {
+   "start": 1.04,
+   "end": 5.16,
+   "text": "You speak often of growing up in Northern Maine and Caribou.",
+   "words": [
+    {
+     "w": "You",
+     "start": 1.04,
+     "end": 1.82
+    },
+    {
+     "w": "speak",
+     "start": 1.82,
+     "end": 2.16
+    },
+    {
+     "w": "often",
+     "start": 2.16,
+     "end": 2.44
+    },
+    {
+     "w": "of",
+     "start": 2.44,
+     "end": 2.62
+    },
+    {
+     "w": "growing",
+     "start": 2.62,
+     "end": 2.82
+    },
+    {
+     "w": "up",
+     "start": 2.82,
+     "end": 3.04
+    },
+    {
+     "w": "in",
+     "start": 3.04,
+     "end": 3.3
+    },
+    {
+     "w": "Northern",
+     "start": 3.3,
+     "end": 4.12
+    },
+    {
+     "w": "Maine",
+     "start": 4.12,
+     "end": 4.46
+    },
+    {
+     "w": "and",
+     "start": 4.46,
+     "end": 4.62
+    },
+    {
+     "w": "Caribou.",
+     "start": 4.62,
+     "end": 5.16
+    }
+   ]
+  },
+  {
+   "start": 5.4,
+   "end": 8.28,
+   "text": "Tell me what you kind of, anything about that experience",
+   "words": [
+    {
+     "w": "Tell",
+     "start": 5.4,
+     "end": 5.84
+    },
+    {
+     "w": "me",
+     "start": 5.84,
+     "end": 6.02
+    },
+    {
+     "w": "what",
+     "start": 6.02,
+     "end": 6.52
+    },
+    {
+     "w": "you",
+     "start": 6.52,
+     "end": 6.62
+    },
+    {
+     "w": "kind",
+     "start": 6.62,
+     "end": 6.76
+    },
+    {
+     "w": "of,",
+     "start": 6.76,
+     "end": 6.88
+    },
+    {
+     "w": "anything",
+     "start": 7.0,
+     "end": 7.28
+    },
+    {
+     "w": "about",
+     "start": 7.28,
+     "end": 7.62
+    },
+    {
+     "w": "that",
+     "start": 7.62,
+     "end": 7.84
+    },
+    {
+     "w": "experience",
+     "start": 7.84,
+     "end": 8.28
+    }
+   ]
+  },
+  {
+   "start": 8.28,
+   "end": 9.58,
+   "text": "of growing up in Northern Maine",
+   "words": [
+    {
+     "w": "of",
+     "start": 8.28,
+     "end": 8.46
+    },
+    {
+     "w": "growing",
+     "start": 8.46,
+     "end": 8.66
+    },
+    {
+     "w": "up",
+     "start": 8.66,
+     "end": 8.9
+    },
+    {
+     "w": "in",
+     "start": 8.9,
+     "end": 9.06
+    },
+    {
+     "w": "Northern",
+     "start": 9.06,
+     "end": 9.22
+    },
+    {
+     "w": "Maine",
+     "start": 9.22,
+     "end": 9.58
+    }
+   ]
+  },
+  {
+   "start": 9.58,
+   "end": 12.3,
+   "text": "that prepared you for this next experience?",
+   "words": [
+    {
+     "w": "that",
+     "start": 9.58,
+     "end": 9.84
+    },
+    {
+     "w": "prepared",
+     "start": 9.84,
+     "end": 10.44
+    },
+    {
+     "w": "you",
+     "start": 10.44,
+     "end": 10.82
+    },
+    {
+     "w": "for",
+     "start": 10.82,
+     "end": 11.1
+    },
+    {
+     "w": "this",
+     "start": 11.1,
+     "end": 11.46
+    },
+    {
+     "w": "next",
+     "start": 11.46,
+     "end": 11.66
+    },
+    {
+     "w": "experience?",
+     "start": 11.66,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "start": 14.81,
+   "end": 16.95,
+   "text": "I think for me growing up in a place",
+   "words": [
+    {
+     "w": "I",
+     "start": 14.81,
+     "end": 15.33
+    },
+    {
+     "w": "think",
+     "start": 15.33,
+     "end": 15.49
+    },
+    {
+     "w": "for",
+     "start": 15.49,
+     "end": 15.71
+    },
+    {
+     "w": "me",
+     "start": 15.71,
+     "end": 15.87
+    },
+    {
+     "w": "growing",
+     "start": 15.87,
+     "end": 16.09
+    },
+    {
+     "w": "up",
+     "start": 16.09,
+     "end": 16.45
+    },
+    {
+     "w": "in",
+     "start": 16.45,
+     "end": 16.61
+    },
+    {
+     "w": "a",
+     "start": 16.61,
+     "end": 16.67
+    },
+    {
+     "w": "place",
+     "start": 16.67,
+     "end": 16.95
+    }
+   ]
+  },
+  {
+   "start": 16.95,
+   "end": 19.09,
+   "text": "that was pretty remote, had a lot of trees",
+   "words": [
+    {
+     "w": "that",
+     "start": 16.95,
+     "end": 17.27
+    },
+    {
+     "w": "was",
+     "start": 17.27,
+     "end": 17.47
+    },
+    {
+     "w": "pretty",
+     "start": 17.47,
+     "end": 17.73
+    },
+    {
+     "w": "remote,",
+     "start": 17.73,
+     "end": 18.15
+    },
+    {
+     "w": "had",
+     "start": 18.17,
+     "end": 18.49
+    },
+    {
+     "w": "a",
+     "start": 18.49,
+     "end": 18.59
+    },
+    {
+     "w": "lot",
+     "start": 18.59,
+     "end": 18.73
+    },
+    {
+     "w": "of",
+     "start": 18.73,
+     "end": 18.79
+    },
+    {
+     "w": "trees",
+     "start": 18.79,
+     "end": 19.09
+    }
+   ]
+  },
+  {
+   "start": 19.09,
+   "end": 20.43,
+   "text": "around a lot of nature.",
+   "words": [
+    {
+     "w": "around",
+     "start": 19.09,
+     "end": 19.41
+    },
+    {
+     "w": "a",
+     "start": 19.41,
+     "end": 19.79
+    },
+    {
+     "w": "lot",
+     "start": 19.79,
+     "end": 19.95
+    },
+    {
+     "w": "of",
+     "start": 19.95,
+     "end": 20.07
+    },
+    {
+     "w": "nature.",
+     "start": 20.07,
+     "end": 20.43
+    }
+   ]
+  },
+  {
+   "start": 21.01,
+   "end": 23.27,
+   "text": "I think that really ignited in me,",
+   "words": [
+    {
+     "w": "I",
+     "start": 21.01,
+     "end": 21.03
+    },
+    {
+     "w": "think",
+     "start": 21.03,
+     "end": 21.25
+    },
+    {
+     "w": "that",
+     "start": 21.25,
+     "end": 21.49
+    },
+    {
+     "w": "really",
+     "start": 21.49,
+     "end": 21.97
+    },
+    {
+     "w": "ignited",
+     "start": 21.97,
+     "end": 22.69
+    },
+    {
+     "w": "in",
+     "start": 22.69,
+     "end": 23.11
+    },
+    {
+     "w": "me,",
+     "start": 23.11,
+     "end": 23.27
+    }
+   ]
+  },
+  {
+   "start": 23.35,
+   "end": 26.27,
+   "text": "this passion for exploration and this appreciation for nature",
+   "words": [
+    {
+     "w": "this",
+     "start": 23.35,
+     "end": 23.49
+    },
+    {
+     "w": "passion",
+     "start": 23.49,
+     "end": 23.83
+    },
+    {
+     "w": "for",
+     "start": 23.83,
+     "end": 24.11
+    },
+    {
+     "w": "exploration",
+     "start": 24.11,
+     "end": 24.43
+    },
+    {
+     "w": "and",
+     "start": 24.43,
+     "end": 25.07
+    },
+    {
+     "w": "this",
+     "start": 25.07,
+     "end": 25.21
+    },
+    {
+     "w": "appreciation",
+     "start": 25.21,
+     "end": 25.43
+    },
+    {
+     "w": "for",
+     "start": 25.43,
+     "end": 26.03
+    },
+    {
+     "w": "nature",
+     "start": 26.03,
+     "end": 26.27
+    }
+   ]
+  },
+  {
+   "start": 26.61,
+   "end": 29.53,
+   "text": "and really the scientific curiosity in trying to learn",
+   "words": [
+    {
+     "w": "and",
+     "start": 26.61,
+     "end": 26.87
+    },
+    {
+     "w": "really",
+     "start": 26.87,
+     "end": 27.11
+    },
+    {
+     "w": "the",
+     "start": 27.11,
+     "end": 27.31
+    },
+    {
+     "w": "scientific",
+     "start": 27.31,
+     "end": 27.69
+    },
+    {
+     "w": "curiosity",
+     "start": 27.69,
+     "end": 28.19
+    },
+    {
+     "w": "in",
+     "start": 28.19,
+     "end": 28.77
+    },
+    {
+     "w": "trying",
+     "start": 28.77,
+     "end": 29.01
+    },
+    {
+     "w": "to",
+     "start": 29.01,
+     "end": 29.31
+    },
+    {
+     "w": "learn",
+     "start": 29.31,
+     "end": 29.53
+    }
+   ]
+  },
+  {
+   "start": 29.53,
+   "end": 32.35,
+   "text": "more and understand more about the natural world around us.",
+   "words": [
+    {
+     "w": "more",
+     "start": 29.53,
+     "end": 29.85
+    },
+    {
+     "w": "and",
+     "start": 29.85,
+     "end": 30.03
+    },
+    {
+     "w": "understand",
+     "start": 30.03,
+     "end": 30.31
+    },
+    {
+     "w": "more",
+     "start": 30.31,
+     "end": 30.79
+    },
+    {
+     "w": "about",
+     "start": 30.79,
+     "end": 30.99
+    },
+    {
+     "w": "the",
+     "start": 30.99,
+     "end": 31.15
+    },
+    {
+     "w": "natural",
+     "start": 31.15,
+     "end": 31.43
+    },
+    {
+     "w": "world",
+     "start": 31.43,
+     "end": 31.81
+    },
+    {
+     "w": "around",
+     "start": 31.81,
+     "end": 32.05
+    },
+    {
+     "w": "us.",
+     "start": 32.05,
+     "end": 32.35
+    }
+   ]
+  },
+  {
+   "start": 32.75,
+   "end": 34.15,
+   "text": "That was something that got me interested",
+   "words": [
+    {
+     "w": "That",
+     "start": 32.75,
+     "end": 32.97
+    },
+    {
+     "w": "was",
+     "start": 32.97,
+     "end": 33.11
+    },
+    {
+     "w": "something",
+     "start": 33.11,
+     "end": 33.41
+    },
+    {
+     "w": "that",
+     "start": 33.41,
+     "end": 33.59
+    },
+    {
+     "w": "got",
+     "start": 33.59,
+     "end": 33.73
+    },
+    {
+     "w": "me",
+     "start": 33.73,
+     "end": 33.91
+    },
+    {
+     "w": "interested",
+     "start": 33.91,
+     "end": 34.15
+    }
+   ]
+  },
+  {
+   "start": 34.15,
+   "end": 37.25,
+   "text": "in my previous career as a physiologist and a biologist.",
+   "words": [
+    {
+     "w": "in",
+     "start": 34.15,
+     "end": 34.65
+    },
+    {
+     "w": "my",
+     "start": 34.65,
+     "end": 34.79
+    },
+    {
+     "w": "previous",
+     "start": 34.79,
+     "end": 35.05
+    },
+    {
+     "w": "career",
+     "start": 35.05,
+     "end": 35.45
+    },
+    {
+     "w": "as",
+     "start": 35.45,
+     "end": 35.93
+    },
+    {
+     "w": "a",
+     "start": 35.93,
+     "end": 36.03
+    },
+    {
+     "w": "physiologist",
+     "start": 36.03,
+     "end": 36.61
+    },
+    {
+     "w": "and",
+     "start": 36.61,
+     "end": 36.87
+    },
+    {
+     "w": "a",
+     "start": 36.87,
+     "end": 36.93
+    },
+    {
+     "w": "biologist.",
+     "start": 36.93,
+     "end": 37.25
+    }
+   ]
+  },
+  {
+   "start": 38.11,
+   "end": 39.87,
+   "text": "And of course the same is true in this role",
+   "words": [
+    {
+     "w": "And",
+     "start": 38.11,
+     "end": 38.15
+    },
+    {
+     "w": "of",
+     "start": 38.15,
+     "end": 38.31
+    },
+    {
+     "w": "course",
+     "start": 38.31,
+     "end": 38.45
+    },
+    {
+     "w": "the",
+     "start": 38.45,
+     "end": 38.67
+    },
+    {
+     "w": "same",
+     "start": 38.67,
+     "end": 38.85
+    },
+    {
+     "w": "is",
+     "start": 38.85,
+     "end": 39.01
+    },
+    {
+     "w": "true",
+     "start": 39.01,
+     "end": 39.33
+    },
+    {
+     "w": "in",
+     "start": 39.33,
+     "end": 39.59
+    },
+    {
+     "w": "this",
+     "start": 39.59,
+     "end": 39.73
+    },
+    {
+     "w": "role",
+     "start": 39.73,
+     "end": 39.87
+    }
+   ]
+  },
+  {
+   "start": 39.87,
+   "end": 40.87,
+   "text": "as an astronaut now.",
+   "words": [
+    {
+     "w": "as",
+     "start": 39.87,
+     "end": 40.07
+    },
+    {
+     "w": "an",
+     "start": 40.07,
+     "end": 40.15
+    },
+    {
+     "w": "astronaut",
+     "start": 40.15,
+     "end": 40.39
+    },
+    {
+     "w": "now.",
+     "start": 40.39,
+     "end": 40.87
+    }
+   ]
+  },
+  {
+   "start": 45.0,
+   "end": 47.18,
+   "text": "I've been following you on Instagram",
+   "words": [
+    {
+     "w": "I've",
+     "start": 45.0,
+     "end": 45.4
+    },
+    {
+     "w": "been",
+     "start": 45.4,
+     "end": 45.46
+    },
+    {
+     "w": "following",
+     "start": 45.46,
+     "end": 45.74
+    },
+    {
+     "w": "you",
+     "start": 45.74,
+     "end": 46.12
+    },
+    {
+     "w": "on",
+     "start": 46.12,
+     "end": 46.7
+    },
+    {
+     "w": "Instagram",
+     "start": 46.7,
+     "end": 47.18
+    }
+   ]
+  },
+  {
+   "start": 47.18,
+   "end": 49.5,
+   "text": "and we've seen you describe yourself as a foodie.",
+   "words": [
+    {
+     "w": "and",
+     "start": 47.18,
+     "end": 47.48
+    },
+    {
+     "w": "we've",
+     "start": 47.48,
+     "end": 47.72
+    },
+    {
+     "w": "seen",
+     "start": 47.72,
+     "end": 47.9
+    },
+    {
+     "w": "you",
+     "start": 47.9,
+     "end": 48.02
+    },
+    {
+     "w": "describe",
+     "start": 48.02,
+     "end": 48.26
+    },
+    {
+     "w": "yourself",
+     "start": 48.26,
+     "end": 48.7
+    },
+    {
+     "w": "as",
+     "start": 48.7,
+     "end": 48.92
+    },
+    {
+     "w": "a",
+     "start": 48.92,
+     "end": 49.04
+    },
+    {
+     "w": "foodie.",
+     "start": 49.04,
+     "end": 49.5
+    }
+   ]
+  },
+  {
+   "start": 49.84,
+   "end": 51.42,
+   "text": "So what do you think about the food",
+   "words": [
+    {
+     "w": "So",
+     "start": 49.84,
+     "end": 49.9
+    },
+    {
+     "w": "what",
+     "start": 49.9,
+     "end": 50.04
+    },
+    {
+     "w": "do",
+     "start": 50.04,
+     "end": 50.12
+    },
+    {
+     "w": "you",
+     "start": 50.12,
+     "end": 50.16
+    },
+    {
+     "w": "think",
+     "start": 50.16,
+     "end": 50.34
+    },
+    {
+     "w": "about",
+     "start": 50.34,
+     "end": 50.6
+    },
+    {
+     "w": "the",
+     "start": 50.6,
+     "end": 50.82
+    },
+    {
+     "w": "food",
+     "start": 50.82,
+     "end": 51.42
+    }
+   ]
+  },
+  {
+   "start": 51.42,
+   "end": 53.46,
+   "text": "that you'll be experiencing up on the space station?",
+   "words": [
+    {
+     "w": "that",
+     "start": 51.42,
+     "end": 51.58
+    },
+    {
+     "w": "you'll",
+     "start": 51.58,
+     "end": 51.8
+    },
+    {
+     "w": "be",
+     "start": 51.8,
+     "end": 52.08
+    },
+    {
+     "w": "experiencing",
+     "start": 52.08,
+     "end": 52.44
+    },
+    {
+     "w": "up",
+     "start": 52.44,
+     "end": 52.78
+    },
+    {
+     "w": "on",
+     "start": 52.78,
+     "end": 52.88
+    },
+    {
+     "w": "the",
+     "start": 52.88,
+     "end": 53.0
+    },
+    {
+     "w": "space",
+     "start": 53.0,
+     "end": 53.18
+    },
+    {
+     "w": "station?",
+     "start": 53.18,
+     "end": 53.46
+    }
+   ]
+  },
+  {
+   "start": 54.74,
+   "end": 57.04,
+   "text": "We actually have quite a wide variety",
+   "words": [
+    {
+     "w": "We",
+     "start": 54.74,
+     "end": 55.22
+    },
+    {
+     "w": "actually",
+     "start": 55.22,
+     "end": 55.42
+    },
+    {
+     "w": "have",
+     "start": 55.42,
+     "end": 55.8
+    },
+    {
+     "w": "quite",
+     "start": 55.8,
+     "end": 56.1
+    },
+    {
+     "w": "a",
+     "start": 56.1,
+     "end": 56.36
+    },
+    {
+     "w": "wide",
+     "start": 56.36,
+     "end": 56.62
+    },
+    {
+     "w": "variety",
+     "start": 56.62,
+     "end": 57.04
+    }
+   ]
+  },
+  {
+   "start": 57.04,
+   "end": 59.32,
+   "text": "of food items on the space station now.",
+   "words": [
+    {
+     "w": "of",
+     "start": 57.04,
+     "end": 57.54
+    },
+    {
+     "w": "food",
+     "start": 57.54,
+     "end": 57.98
+    },
+    {
+     "w": "items",
+     "start": 57.98,
+     "end": 58.2
+    },
+    {
+     "w": "on",
+     "start": 58.2,
+     "end": 58.44
+    },
+    {
+     "w": "the",
+     "start": 58.44,
+     "end": 58.54
+    },
+    {
+     "w": "space",
+     "start": 58.54,
+     "end": 58.68
+    },
+    {
+     "w": "station",
+     "start": 58.68,
+     "end": 59.08
+    },
+    {
+     "w": "now.",
+     "start": 59.08,
+     "end": 59.32
+    }
+   ]
+  },
+  {
+   "start": 59.58,
+   "end": 62.4,
+   "text": "There is a food lab at NASA in Johnson Space Center",
+   "words": [
+    {
+     "w": "There",
+     "start": 59.58,
+     "end": 59.66
+    },
+    {
+     "w": "is",
+     "start": 59.66,
+     "end": 59.9
+    },
+    {
+     "w": "a",
+     "start": 59.9,
+     "end": 60.06
+    },
+    {
+     "w": "food",
+     "start": 60.06,
+     "end": 60.34
+    },
+    {
+     "w": "lab",
+     "start": 60.34,
+     "end": 60.64
+    },
+    {
+     "w": "at",
+     "start": 60.64,
+     "end": 60.96
+    },
+    {
+     "w": "NASA",
+     "start": 60.96,
+     "end": 61.18
+    },
+    {
+     "w": "in",
+     "start": 61.18,
+     "end": 61.56
+    },
+    {
+     "w": "Johnson",
+     "start": 61.56,
+     "end": 61.72
+    },
+    {
+     "w": "Space",
+     "start": 61.72,
+     "end": 62.04
+    },
+    {
+     "w": "Center",
+     "start": 62.04,
+     "end": 62.4
+    }
+   ]
+  },
+  {
+   "start": 62.4,
+   "end": 64.12,
+   "text": "which develops new foods all the time.",
+   "words": [
+    {
+     "w": "which",
+     "start": 62.4,
+     "end": 62.6
+    },
+    {
+     "w": "develops",
+     "start": 62.6,
+     "end": 62.88
+    },
+    {
+     "w": "new",
+     "start": 62.88,
+     "end": 63.2
+    },
+    {
+     "w": "foods",
+     "start": 63.2,
+     "end": 63.48
+    },
+    {
+     "w": "all",
+     "start": 63.48,
+     "end": 63.7
+    },
+    {
+     "w": "the",
+     "start": 63.7,
+     "end": 63.8
+    },
+    {
+     "w": "time.",
+     "start": 63.8,
+     "end": 64.12
+    }
+   ]
+  },
+  {
+   "start": 64.58,
+   "end": 66.6,
+   "text": "We also have access to foods from the Russians",
+   "words": [
+    {
+     "w": "We",
+     "start": 64.58,
+     "end": 64.68
+    },
+    {
+     "w": "also",
+     "start": 64.68,
+     "end": 64.86
+    },
+    {
+     "w": "have",
+     "start": 64.86,
+     "end": 65.14
+    },
+    {
+     "w": "access",
+     "start": 65.14,
+     "end": 65.42
+    },
+    {
+     "w": "to",
+     "start": 65.42,
+     "end": 65.68
+    },
+    {
+     "w": "foods",
+     "start": 65.68,
+     "end": 65.92
+    },
+    {
+     "w": "from",
+     "start": 65.92,
+     "end": 66.24
+    },
+    {
+     "w": "the",
+     "start": 66.24,
+     "end": 66.38
+    },
+    {
+     "w": "Russians",
+     "start": 66.38,
+     "end": 66.6
+    }
+   ]
+  },
+  {
+   "start": 66.6,
+   "end": 68.58,
+   "text": "and our international partners as well.",
+   "words": [
+    {
+     "w": "and",
+     "start": 66.6,
+     "end": 67.06
+    },
+    {
+     "w": "our",
+     "start": 67.06,
+     "end": 67.14
+    },
+    {
+     "w": "international",
+     "start": 67.14,
+     "end": 67.44
+    },
+    {
+     "w": "partners",
+     "start": 67.44,
+     "end": 67.94
+    },
+    {
+     "w": "as",
+     "start": 67.94,
+     "end": 68.34
+    },
+    {
+     "w": "well.",
+     "start": 68.34,
+     "end": 68.58
+    }
+   ]
+  },
+  {
+   "start": 68.9,
+   "end": 72.16,
+   "text": "And I'll be participating in a food physiology experiment too",
+   "words": [
+    {
+     "w": "And",
+     "start": 68.9,
+     "end": 68.94
+    },
+    {
+     "w": "I'll",
+     "start": 68.94,
+     "end": 69.14
+    },
+    {
+     "w": "be",
+     "start": 69.14,
+     "end": 69.3
+    },
+    {
+     "w": "participating",
+     "start": 69.3,
+     "end": 70.08
+    },
+    {
+     "w": "in",
+     "start": 70.08,
+     "end": 70.56
+    },
+    {
+     "w": "a",
+     "start": 70.56,
+     "end": 70.62
+    },
+    {
+     "w": "food",
+     "start": 70.62,
+     "end": 70.78
+    },
+    {
+     "w": "physiology",
+     "start": 70.78,
+     "end": 71.12
+    },
+    {
+     "w": "experiment",
+     "start": 71.12,
+     "end": 71.74
+    },
+    {
+     "w": "too",
+     "start": 71.74,
+     "end": 72.16
+    }
+   ]
+  },
+  {
+   "start": 72.16,
+   "end": 73.8,
+   "text": "looking at some of the newer few items",
+   "words": [
+    {
+     "w": "looking",
+     "start": 72.16,
+     "end": 72.42
+    },
+    {
+     "w": "at",
+     "start": 72.42,
+     "end": 72.66
+    },
+    {
+     "w": "some",
+     "start": 72.66,
+     "end": 72.8
+    },
+    {
+     "w": "of",
+     "start": 72.8,
+     "end": 72.9
+    },
+    {
+     "w": "the",
+     "start": 72.9,
+     "end": 72.98
+    },
+    {
+     "w": "newer",
+     "start": 72.98,
+     "end": 73.2
+    },
+    {
+     "w": "few",
+     "start": 73.2,
+     "end": 73.48
+    },
+    {
+     "w": "items",
+     "start": 73.48,
+     "end": 73.8
+    }
+   ]
+  },
+  {
+   "start": 73.8,
+   "end": 74.88,
+   "text": "and some of the different nutrients",
+   "words": [
+    {
+     "w": "and",
+     "start": 73.8,
+     "end": 74.04
+    },
+    {
+     "w": "some",
+     "start": 74.04,
+     "end": 74.18
+    },
+    {
+     "w": "of",
+     "start": 74.18,
+     "end": 74.3
+    },
+    {
+     "w": "the",
+     "start": 74.3,
+     "end": 74.38
+    },
+    {
+     "w": "different",
+     "start": 74.38,
+     "end": 74.66
+    },
+    {
+     "w": "nutrients",
+     "start": 74.66,
+     "end": 74.88
+    }
+   ]
+  },
+  {
+   "start": 74.88,
+   "end": 78.5,
+   "text": "and seeing how that helps us maintain our fitness",
+   "words": [
+    {
+     "w": "and",
+     "start": 74.88,
+     "end": 75.38
+    },
+    {
+     "w": "seeing",
+     "start": 75.38,
+     "end": 75.58
+    },
+    {
+     "w": "how",
+     "start": 75.58,
+     "end": 75.9
+    },
+    {
+     "w": "that",
+     "start": 75.9,
+     "end": 76.08
+    },
+    {
+     "w": "helps",
+     "start": 76.08,
+     "end": 76.32
+    },
+    {
+     "w": "us",
+     "start": 76.32,
+     "end": 76.56
+    },
+    {
+     "w": "maintain",
+     "start": 76.56,
+     "end": 77.32
+    },
+    {
+     "w": "our",
+     "start": 77.32,
+     "end": 78.1
+    },
+    {
+     "w": "fitness",
+     "start": 78.1,
+     "end": 78.5
+    }
+   ]
+  },
+  {
+   "start": 78.5,
+   "end": 80.42,
+   "text": "and keep us healthy while on board.",
+   "words": [
+    {
+     "w": "and",
+     "start": 78.5,
+     "end": 79.0
+    },
+    {
+     "w": "keep",
+     "start": 79.0,
+     "end": 79.28
+    },
+    {
+     "w": "us",
+     "start": 79.28,
+     "end": 79.44
+    },
+    {
+     "w": "healthy",
+     "start": 79.44,
+     "end": 79.66
+    },
+    {
+     "w": "while",
+     "start": 79.66,
+     "end": 79.98
+    },
+    {
+     "w": "on",
+     "start": 79.98,
+     "end": 80.22
+    },
+    {
+     "w": "board.",
+     "start": 80.22,
+     "end": 80.42
+    }
+   ]
+  },
+  {
+   "start": 80.74,
+   "end": 82.62,
+   "text": "So I'm excited about sampling all of those things.",
+   "words": [
+    {
+     "w": "So",
+     "start": 80.74,
+     "end": 80.82
+    },
+    {
+     "w": "I'm",
+     "start": 80.82,
+     "end": 81.06
+    },
+    {
+     "w": "excited",
+     "start": 81.06,
+     "end": 81.3
+    },
+    {
+     "w": "about",
+     "start": 81.3,
+     "end": 81.6
+    },
+    {
+     "w": "sampling",
+     "start": 81.6,
+     "end": 81.94
+    },
+    {
+     "w": "all",
+     "start": 81.94,
+     "end": 82.22
+    },
+    {
+     "w": "of",
+     "start": 82.22,
+     "end": 82.34
+    },
+    {
+     "w": "those",
+     "start": 82.34,
+     "end": 82.48
+    },
+    {
+     "w": "things.",
+     "start": 82.48,
+     "end": 82.62
+    }
+   ]
+  },
+  {
+   "start": 87.04,
+   "end": 90.5,
+   "text": "Many people across the US and especially here in Maine",
+   "words": [
+    {
+     "w": "Many",
+     "start": 87.04,
+     "end": 87.56
+    },
+    {
+     "w": "people",
+     "start": 87.56,
+     "end": 87.88
+    },
+    {
+     "w": "across",
+     "start": 87.88,
+     "end": 88.16
+    },
+    {
+     "w": "the",
+     "start": 88.16,
+     "end": 89.38
+    },
+    {
+     "w": "US",
+     "start": 89.38,
+     "end": 89.56
+    },
+    {
+     "w": "and",
+     "start": 89.56,
+     "end": 89.76
+    },
+    {
+     "w": "especially",
+     "start": 89.76,
+     "end": 90.04
+    },
+    {
+     "w": "here",
+     "start": 90.04,
+     "end": 90.3
+    },
+    {
+     "w": "in",
+     "start": 90.3,
+     "end": 90.42
+    },
+    {
+     "w": "Maine",
+     "start": 90.42,
+     "end": 90.5
+    }
+   ]
+  },
+  {
+   "start": 91.2,
+   "end": 93.36,
+   "text": "watching as you're going through this experience.",
+   "words": [
+    {
+     "w": "watching",
+     "start": 91.2,
+     "end": 91.46
+    },
+    {
+     "w": "as",
+     "start": 91.46,
+     "end": 91.74
+    },
+    {
+     "w": "you're",
+     "start": 91.74,
+     "end": 92.12
+    },
+    {
+     "w": "going",
+     "start": 92.12,
+     "end": 92.68
+    },
+    {
+     "w": "through",
+     "start": 92.68,
+     "end": 92.84
+    },
+    {
+     "w": "this",
+     "start": 92.84,
+     "end": 93.0
+    },
+    {
+     "w": "experience.",
+     "start": 93.0,
+     "end": 93.36
+    }
+   ]
+  },
+  {
+   "start": 93.36,
+   "end": 95.6,
+   "text": "Do you have any message in particular",
+   "words": [
+    {
+     "w": "Do",
+     "start": 93.36,
+     "end": 93.68
+    },
+    {
+     "w": "you",
+     "start": 93.68,
+     "end": 93.74
+    },
+    {
+     "w": "have",
+     "start": 93.74,
+     "end": 93.88
+    },
+    {
+     "w": "any",
+     "start": 93.88,
+     "end": 94.0
+    },
+    {
+     "w": "message",
+     "start": 94.0,
+     "end": 95.26
+    },
+    {
+     "w": "in",
+     "start": 95.26,
+     "end": 95.4
+    },
+    {
+     "w": "particular",
+     "start": 95.4,
+     "end": 95.6
+    }
+   ]
+  },
+  {
+   "start": 95.6,
+   "end": 98.38,
+   "text": "for your fellow mainers and the children",
+   "words": [
+    {
+     "w": "for",
+     "start": 95.6,
+     "end": 96.16
+    },
+    {
+     "w": "your",
+     "start": 96.16,
+     "end": 97.04
+    },
+    {
+     "w": "fellow",
+     "start": 97.04,
+     "end": 97.28
+    },
+    {
+     "w": "mainers",
+     "start": 97.28,
+     "end": 97.7
+    },
+    {
+     "w": "and",
+     "start": 97.7,
+     "end": 97.9
+    },
+    {
+     "w": "the",
+     "start": 97.9,
+     "end": 98.0
+    },
+    {
+     "w": "children",
+     "start": 98.0,
+     "end": 98.38
+    }
+   ]
+  },
+  {
+   "start": 98.38,
+   "end": 99.98,
+   "text": "especially who will be watching?",
+   "words": [
+    {
+     "w": "especially",
+     "start": 98.38,
+     "end": 98.76
+    },
+    {
+     "w": "who",
+     "start": 98.76,
+     "end": 99.12
+    },
+    {
+     "w": "will",
+     "start": 99.12,
+     "end": 99.18
+    },
+    {
+     "w": "be",
+     "start": 99.18,
+     "end": 99.76
+    },
+    {
+     "w": "watching?",
+     "start": 99.76,
+     "end": 99.98
+    }
+   ]
+  },
+  {
+   "start": 101.56,
+   "end": 103.6,
+   "text": "Well, first of all, I'm really just excited",
+   "words": [
+    {
+     "w": "Well,",
+     "start": 101.56,
+     "end": 102.04
+    },
+    {
+     "w": "first",
+     "start": 102.1,
+     "end": 102.28
+    },
+    {
+     "w": "of",
+     "start": 102.28,
+     "end": 102.44
+    },
+    {
+     "w": "all,",
+     "start": 102.44,
+     "end": 102.58
+    },
+    {
+     "w": "I'm",
+     "start": 102.58,
+     "end": 102.86
+    },
+    {
+     "w": "really",
+     "start": 102.86,
+     "end": 103.02
+    },
+    {
+     "w": "just",
+     "start": 103.02,
+     "end": 103.3
+    },
+    {
+     "w": "excited",
+     "start": 103.3,
+     "end": 103.6
+    }
+   ]
+  },
+  {
+   "start": 103.6,
+   "end": 105.38,
+   "text": "to share this adventure with everybody.",
+   "words": [
+    {
+     "w": "to",
+     "start": 103.6,
+     "end": 103.88
+    },
+    {
+     "w": "share",
+     "start": 103.88,
+     "end": 104.1
+    },
+    {
+     "w": "this",
+     "start": 104.1,
+     "end": 104.3
+    },
+    {
+     "w": "adventure",
+     "start": 104.3,
+     "end": 104.66
+    },
+    {
+     "w": "with",
+     "start": 104.66,
+     "end": 104.84
+    },
+    {
+     "w": "everybody.",
+     "start": 104.84,
+     "end": 105.38
+    }
+   ]
+  },
+  {
+   "start": 105.6,
+   "end": 107.46,
+   "text": "This is certainly nothing that I could have accomplished",
+   "words": [
+    {
+     "w": "This",
+     "start": 105.6,
+     "end": 105.72
+    },
+    {
+     "w": "is",
+     "start": 105.72,
+     "end": 105.82
+    },
+    {
+     "w": "certainly",
+     "start": 105.82,
+     "end": 106.12
+    },
+    {
+     "w": "nothing",
+     "start": 106.12,
+     "end": 106.52
+    },
+    {
+     "w": "that",
+     "start": 106.52,
+     "end": 106.76
+    },
+    {
+     "w": "I",
+     "start": 106.76,
+     "end": 106.88
+    },
+    {
+     "w": "could",
+     "start": 106.88,
+     "end": 107.0
+    },
+    {
+     "w": "have",
+     "start": 107.0,
+     "end": 107.06
+    },
+    {
+     "w": "accomplished",
+     "start": 107.06,
+     "end": 107.46
+    }
+   ]
+  },
+  {
+   "start": 107.46,
+   "end": 109.42,
+   "text": "on my own and it really started back",
+   "words": [
+    {
+     "w": "on",
+     "start": 107.46,
+     "end": 107.7
+    },
+    {
+     "w": "my",
+     "start": 107.7,
+     "end": 107.9
+    },
+    {
+     "w": "own",
+     "start": 107.9,
+     "end": 108.18
+    },
+    {
+     "w": "and",
+     "start": 108.18,
+     "end": 108.36
+    },
+    {
+     "w": "it",
+     "start": 108.36,
+     "end": 108.46
+    },
+    {
+     "w": "really",
+     "start": 108.46,
+     "end": 108.62
+    },
+    {
+     "w": "started",
+     "start": 108.62,
+     "end": 109.04
+    },
+    {
+     "w": "back",
+     "start": 109.04,
+     "end": 109.42
+    }
+   ]
+  },
+  {
+   "start": 109.42,
+   "end": 111.62,
+   "text": "to the foundations of my childhood",
+   "words": [
+    {
+     "w": "to",
+     "start": 109.42,
+     "end": 109.8
+    },
+    {
+     "w": "the",
+     "start": 109.8,
+     "end": 110.32
+    },
+    {
+     "w": "foundations",
+     "start": 110.32,
+     "end": 110.78
+    },
+    {
+     "w": "of",
+     "start": 110.78,
+     "end": 111.16
+    },
+    {
+     "w": "my",
+     "start": 111.16,
+     "end": 111.28
+    },
+    {
+     "w": "childhood",
+     "start": 111.28,
+     "end": 111.62
+    }
+   ]
+  },
+  {
+   "start": 111.62,
+   "end": 114.02,
+   "text": "and my education right there in the state of Maine.",
+   "words": [
+    {
+     "w": "and",
+     "start": 111.62,
+     "end": 112.02
+    },
+    {
+     "w": "my",
+     "start": 112.02,
+     "end": 112.16
+    },
+    {
+     "w": "education",
+     "start": 112.16,
+     "end": 112.44
+    },
+    {
+     "w": "right",
+     "start": 112.44,
+     "end": 112.92
+    },
+    {
+     "w": "there",
+     "start": 112.92,
+     "end": 113.16
+    },
+    {
+     "w": "in",
+     "start": 113.16,
+     "end": 113.36
+    },
+    {
+     "w": "the",
+     "start": 113.36,
+     "end": 113.46
+    },
+    {
+     "w": "state",
+     "start": 113.46,
+     "end": 113.6
+    },
+    {
+     "w": "of",
+     "start": 113.6,
+     "end": 113.78
+    },
+    {
+     "w": "Maine.",
+     "start": 113.78,
+     "end": 114.02
+    }
+   ]
+  },
+  {
+   "start": 114.66,
+   "end": 116.4,
+   "text": "And I think especially for the children watching",
+   "words": [
+    {
+     "w": "And",
+     "start": 114.66,
+     "end": 114.68
+    },
+    {
+     "w": "I",
+     "start": 114.68,
+     "end": 114.8
+    },
+    {
+     "w": "think",
+     "start": 114.8,
+     "end": 114.96
+    },
+    {
+     "w": "especially",
+     "start": 114.96,
+     "end": 115.32
+    },
+    {
+     "w": "for",
+     "start": 115.32,
+     "end": 115.64
+    },
+    {
+     "w": "the",
+     "start": 115.64,
+     "end": 115.74
+    },
+    {
+     "w": "children",
+     "start": 115.74,
+     "end": 115.94
+    },
+    {
+     "w": "watching",
+     "start": 115.94,
+     "end": 116.4
+    }
+   ]
+  },
+  {
+   "start": 116.4,
+   "end": 117.62,
+   "text": "it is really too important.",
+   "words": [
+    {
+     "w": "it",
+     "start": 116.4,
+     "end": 116.7
+    },
+    {
+     "w": "is",
+     "start": 116.7,
+     "end": 116.84
+    },
+    {
+     "w": "really",
+     "start": 116.84,
+     "end": 117.1
+    },
+    {
+     "w": "too",
+     "start": 117.1,
+     "end": 117.3
+    },
+    {
+     "w": "important.",
+     "start": 117.3,
+     "end": 117.62
+    }
+   ]
+  },
+  {
+   "start": 117.94,
+   "end": 119.98,
+   "text": "It was very important to remember",
+   "words": [
+    {
+     "w": "It",
+     "start": 117.94,
+     "end": 117.94
+    },
+    {
+     "w": "was",
+     "start": 117.94,
+     "end": 118.06
+    },
+    {
+     "w": "very",
+     "start": 118.06,
+     "end": 119.12
+    },
+    {
+     "w": "important",
+     "start": 119.12,
+     "end": 119.5
+    },
+    {
+     "w": "to",
+     "start": 119.5,
+     "end": 119.72
+    },
+    {
+     "w": "remember",
+     "start": 119.72,
+     "end": 119.98
+    }
+   ]
+  },
+  {
+   "start": 119.98,
+   "end": 122.0,
+   "text": "it doesn't matter where you come from",
+   "words": [
+    {
+     "w": "it",
+     "start": 119.98,
+     "end": 120.5
+    },
+    {
+     "w": "doesn't",
+     "start": 120.5,
+     "end": 120.74
+    },
+    {
+     "w": "matter",
+     "start": 120.74,
+     "end": 120.88
+    },
+    {
+     "w": "where",
+     "start": 120.88,
+     "end": 121.16
+    },
+    {
+     "w": "you",
+     "start": 121.16,
+     "end": 121.28
+    },
+    {
+     "w": "come",
+     "start": 121.28,
+     "end": 121.44
+    },
+    {
+     "w": "from",
+     "start": 121.44,
+     "end": 122.0
+    }
+   ]
+  },
+  {
+   "start": 122.0,
+   "end": 125.02,
+   "text": "or what specific aspects of your past are there.",
+   "words": [
+    {
+     "w": "or",
+     "start": 122.0,
+     "end": 122.38
+    },
+    {
+     "w": "what",
+     "start": 122.38,
+     "end": 122.84
+    },
+    {
+     "w": "specific",
+     "start": 122.84,
+     "end": 123.24
+    },
+    {
+     "w": "aspects",
+     "start": 123.24,
+     "end": 123.68
+    },
+    {
+     "w": "of",
+     "start": 123.68,
+     "end": 124.14
+    },
+    {
+     "w": "your",
+     "start": 124.14,
+     "end": 124.26
+    },
+    {
+     "w": "past",
+     "start": 124.26,
+     "end": 124.56
+    },
+    {
+     "w": "are",
+     "start": 124.56,
+     "end": 124.84
+    },
+    {
+     "w": "there.",
+     "start": 124.84,
+     "end": 125.02
+    }
+   ]
+  },
+  {
+   "start": 125.32,
+   "end": 127.32,
+   "text": "You can really do whatever it is that you want,",
+   "words": [
+    {
+     "w": "You",
+     "start": 125.32,
+     "end": 125.44
+    },
+    {
+     "w": "can",
+     "start": 125.44,
+     "end": 125.58
+    },
+    {
+     "w": "really",
+     "start": 125.58,
+     "end": 125.76
+    },
+    {
+     "w": "do",
+     "start": 125.76,
+     "end": 126.06
+    },
+    {
+     "w": "whatever",
+     "start": 126.06,
+     "end": 126.34
+    },
+    {
+     "w": "it",
+     "start": 126.34,
+     "end": 126.74
+    },
+    {
+     "w": "is",
+     "start": 126.74,
+     "end": 126.88
+    },
+    {
+     "w": "that",
+     "start": 126.88,
+     "end": 127.0
+    },
+    {
+     "w": "you",
+     "start": 127.0,
+     "end": 127.12
+    },
+    {
+     "w": "want,",
+     "start": 127.12,
+     "end": 127.32
+    }
+   ]
+  },
+  {
+   "start": 127.4,
+   "end": 129.1,
+   "text": "whatever it is that you set your mind to",
+   "words": [
+    {
+     "w": "whatever",
+     "start": 127.4,
+     "end": 127.56
+    },
+    {
+     "w": "it",
+     "start": 127.56,
+     "end": 127.82
+    },
+    {
+     "w": "is",
+     "start": 127.82,
+     "end": 127.94
+    },
+    {
+     "w": "that",
+     "start": 127.94,
+     "end": 128.04
+    },
+    {
+     "w": "you",
+     "start": 128.04,
+     "end": 128.14
+    },
+    {
+     "w": "set",
+     "start": 128.14,
+     "end": 128.26
+    },
+    {
+     "w": "your",
+     "start": 128.26,
+     "end": 128.44
+    },
+    {
+     "w": "mind",
+     "start": 128.44,
+     "end": 128.68
+    },
+    {
+     "w": "to",
+     "start": 128.68,
+     "end": 129.1
+    }
+   ]
+  },
+  {
+   "start": 129.1,
+   "end": 131.02,
+   "text": "as long as you put the work in",
+   "words": [
+    {
+     "w": "as",
+     "start": 129.1,
+     "end": 129.64
+    },
+    {
+     "w": "long",
+     "start": 129.64,
+     "end": 129.82
+    },
+    {
+     "w": "as",
+     "start": 129.82,
+     "end": 129.98
+    },
+    {
+     "w": "you",
+     "start": 129.98,
+     "end": 130.1
+    },
+    {
+     "w": "put",
+     "start": 130.1,
+     "end": 130.3
+    },
+    {
+     "w": "the",
+     "start": 130.3,
+     "end": 130.5
+    },
+    {
+     "w": "work",
+     "start": 130.5,
+     "end": 130.72
+    },
+    {
+     "w": "in",
+     "start": 130.72,
+     "end": 131.02
+    }
+   ]
+  },
+  {
+   "start": 131.02,
+   "end": 132.56,
+   "text": "and you remain dedicated to that.",
+   "words": [
+    {
+     "w": "and",
+     "start": 131.02,
+     "end": 131.34
+    },
+    {
+     "w": "you",
+     "start": 131.34,
+     "end": 131.5
+    },
+    {
+     "w": "remain",
+     "start": 131.5,
+     "end": 131.66
+    },
+    {
+     "w": "dedicated",
+     "start": 131.66,
+     "end": 131.98
+    },
+    {
+     "w": "to",
+     "start": 131.98,
+     "end": 132.38
+    },
+    {
+     "w": "that.",
+     "start": 132.38,
+     "end": 132.56
+    }
+   ]
+  },
+  {
+   "start": 137.97,
+   "end": 140.05,
+   "text": "Well, thank you so much and best of luck with everything",
+   "words": [
+    {
+     "w": "Well,",
+     "start": 137.97,
+     "end": 138.33
+    },
+    {
+     "w": "thank",
+     "start": 138.39,
+     "end": 138.51
+    },
+    {
+     "w": "you",
+     "start": 138.51,
+     "end": 138.69
+    },
+    {
+     "w": "so",
+     "start": 138.69,
+     "end": 138.87
+    },
+    {
+     "w": "much",
+     "start": 138.87,
+     "end": 139.05
+    },
+    {
+     "w": "and",
+     "start": 139.05,
+     "end": 139.25
+    },
+    {
+     "w": "best",
+     "start": 139.25,
+     "end": 139.47
+    },
+    {
+     "w": "of",
+     "start": 139.47,
+     "end": 139.65
+    },
+    {
+     "w": "luck",
+     "start": 139.65,
+     "end": 139.75
+    },
+    {
+     "w": "with",
+     "start": 139.75,
+     "end": 139.87
+    },
+    {
+     "w": "everything",
+     "start": 139.87,
+     "end": 140.05
+    }
+   ]
+  },
+  {
+   "start": 140.05,
+   "end": 141.39,
+   "text": "and we'll look forward to seeing you",
+   "words": [
+    {
+     "w": "and",
+     "start": 140.05,
+     "end": 140.27
+    },
+    {
+     "w": "we'll",
+     "start": 140.27,
+     "end": 140.43
+    },
+    {
+     "w": "look",
+     "start": 140.43,
+     "end": 140.55
+    },
+    {
+     "w": "forward",
+     "start": 140.55,
+     "end": 140.77
+    },
+    {
+     "w": "to",
+     "start": 140.77,
+     "end": 140.95
+    },
+    {
+     "w": "seeing",
+     "start": 140.95,
+     "end": 141.17
+    },
+    {
+     "w": "you",
+     "start": 141.17,
+     "end": 141.39
+    }
+   ]
+  },
+  {
+   "start": 141.39,
+   "end": 142.67,
+   "text": "and you visit Maine next.",
+   "words": [
+    {
+     "w": "and",
+     "start": 141.39,
+     "end": 141.49
+    },
+    {
+     "w": "you",
+     "start": 141.49,
+     "end": 141.65
+    },
+    {
+     "w": "visit",
+     "start": 141.65,
+     "end": 142.23
+    },
+    {
+     "w": "Maine",
+     "start": 142.23,
+     "end": 142.43
+    },
+    {
+     "w": "next.",
+     "start": 142.43,
+     "end": 142.67
+    }
+   ]
+  },
+  {
+   "start": 144.11,
+   "end": 145.27,
+   "text": "Okay, thanks very much.",
+   "words": [
+    {
+     "w": "Okay,",
+     "start": 144.11,
+     "end": 144.47
+    },
+    {
+     "w": "thanks",
+     "start": 144.51,
+     "end": 144.81
+    },
+    {
+     "w": "very",
+     "start": 144.81,
+     "end": 144.99
+    },
+    {
+     "w": "much.",
+     "start": 144.99,
+     "end": 145.27
+    }
+   ]
+  },
+  {
+   "start": 145.27,
+   "end": 146.75,
+   "text": "Can't wait to go back to Maine after space.",
+   "words": [
+    {
+     "w": "Can't",
+     "start": 145.27,
+     "end": 145.51
+    },
+    {
+     "w": "wait",
+     "start": 145.51,
+     "end": 145.63
+    },
+    {
+     "w": "to",
+     "start": 145.63,
+     "end": 145.75
+    },
+    {
+     "w": "go",
+     "start": 145.75,
+     "end": 145.85
+    },
+    {
+     "w": "back",
+     "start": 145.85,
+     "end": 145.99
+    },
+    {
+     "w": "to",
+     "start": 145.99,
+     "end": 146.13
+    },
+    {
+     "w": "Maine",
+     "start": 146.13,
+     "end": 146.29
+    },
+    {
+     "w": "after",
+     "start": 146.29,
+     "end": 146.51
+    },
+    {
+     "w": "space.",
+     "start": 146.51,
+     "end": 146.75
+    }
+   ]
+  }
+ ]
+}

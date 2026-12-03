@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,62,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,3,10,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:01.23,Default,,0,0,0,,Well, first of all,
+Dialogue: 0,0:00:01.25,0:00:02.25,Default,,0,0,0,,I'm really just {\1c&H0000D4FF&}excited{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.27,0:00:03.31,Default,,0,0,0,,to share this {\1c&H0000D4FF&}adventure{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.33,0:00:04.24,Default,,0,0,0,,with everybody.
+Dialogue: 0,0:00:04.27,0:00:05.17,Default,,0,0,0,,This is certainly nothing
+Dialogue: 0,0:00:05.19,0:00:05.71,Default,,0,0,0,,that I could have
+Dialogue: 0,0:00:05.73,0:00:06.83,Default,,0,0,0,,{\1c&H0000D4FF&}accomplished{\1c&HFFFFFF&} on my own
+Dialogue: 0,0:00:06.85,0:00:07.69,Default,,0,0,0,,and it really {\1c&H0000D4FF&}started{\1c&HFFFFFF&}
+Dialogue: 0,0:00:07.71,0:00:09.43,Default,,0,0,0,,back to the {\1c&H0000D4FF&}foundations{\1c&HFFFFFF&}
+Dialogue: 0,0:00:09.45,0:00:10.67,Default,,0,0,0,,of my {\1c&H0000D4FF&}childhood{\1c&HFFFFFF&} and
+Dialogue: 0,0:00:10.69,0:00:11.81,Default,,0,0,0,,my {\1c&H0000D4FF&}education{\1c&HFFFFFF&} right there
+Dialogue: 0,0:00:11.83,0:00:12.43,Default,,0,0,0,,in the {\1c&H0000D4FF&}state{\1c&HFFFFFF&} of
+Dialogue: 0,0:00:12.45,0:00:13.31,Default,,0,0,0,,{\1c&H0000D4FF&}Maine.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:13.33,0:00:13.97,Default,,0,0,0,,And I think especially
+Dialogue: 0,0:00:13.99,0:00:15.05,Default,,0,0,0,,for the {\1c&H0000D4FF&}children{\1c&HFFFFFF&} watching
+Dialogue: 0,0:00:15.07,0:00:15.95,Default,,0,0,0,,it is really too
+Dialogue: 0,0:00:15.97,0:00:16.59,Default,,0,0,0,,{\1c&H0000D4FF&}important.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:16.61,0:00:18.15,Default,,0,0,0,,It was very {\1c&H0000D4FF&}important{\1c&HFFFFFF&}
+Dialogue: 0,0:00:18.17,0:00:19.39,Default,,0,0,0,,to {\1c&H0000D4FF&}remember{\1c&HFFFFFF&} it doesn't
+Dialogue: 0,0:00:19.41,0:00:20.09,Default,,0,0,0,,{\1c&H0000D4FF&}matter{\1c&HFFFFFF&} where you come
+Dialogue: 0,0:00:20.11,0:00:21.03,Default,,0,0,0,,from or
+Dialogue: 0,0:00:21.05,0:00:22.79,Default,,0,0,0,,what {\1c&H0000D4FF&}specific{\1c&HFFFFFF&} aspects of
+Dialogue: 0,0:00:22.81,0:00:23.97,Default,,0,0,0,,your {\1c&H0000D4FF&}past{\1c&HFFFFFF&} are there.
+Dialogue: 0,0:00:23.99,0:00:24.71,Default,,0,0,0,,You can really do
+Dialogue: 0,0:00:24.73,0:00:25.65,Default,,0,0,0,,{\1c&H0000D4FF&}whatever{\1c&HFFFFFF&} it is that
+Dialogue: 0,0:00:25.67,0:00:26.47,Default,,0,0,0,,you want, {\1c&H0000D4FF&}whatever{\1c&HFFFFFF&} it
+Dialogue: 0,0:00:26.49,0:00:26.91,Default,,0,0,0,,is that you {\1c&H0000D4FF&}set{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.93,0:00:28.29,Default,,0,0,0,,your {\1c&H0000D4FF&}mind{\1c&HFFFFFF&} to as
+Dialogue: 0,0:00:28.31,0:00:28.95,Default,,0,0,0,,{\1c&H0000D4FF&}long{\1c&HFFFFFF&} as you put
+Dialogue: 0,0:00:28.97,0:00:29.99,Default,,0,0,0,,the {\1c&H0000D4FF&}work{\1c&HFFFFFF&} in and
+Dialogue: 0,0:00:30.01,0:00:31.03,Default,,0,0,0,,you remain {\1c&H0000D4FF&}dedicated{\1c&HFFFFFF&} to
+Dialogue: 0,0:00:31.05,0:00:31.95,Default,,0,0,0,,that.
+Dialogue: 0,0:00:31.98,0:00:33.12,Default,,0,0,0,,Okay, {\1c&H0000D4FF&}thanks{\1c&HFFFFFF&} very much.
+Dialogue: 0,0:00:33.14,0:00:33.70,Default,,0,0,0,,Can't {\1c&H0000D4FF&}wait{\1c&HFFFFFF&} to go
+Dialogue: 0,0:00:33.72,0:00:34.36,Default,,0,0,0,,back to {\1c&H0000D4FF&}Maine{\1c&HFFFFFF&} after
+Dialogue: 0,0:00:34.38,0:00:34.80,Default,,0,0,0,,{\1c&H0000D4FF&}space.{\1c&HFFFFFF&}

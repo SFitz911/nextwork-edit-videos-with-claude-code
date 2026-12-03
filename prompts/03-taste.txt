@@ -1,0 +1,7 @@
+Now I want a reusable taste rule that changes future edits according to my own judgement. Here is my judgement, in my words:
+- Open on the answer, not the question: if the clip starts with the interviewer's question, drop it. 
+- Never trim a pause that follows a sentence to less than 0.35 s; shortening is fine, strangling is not.
+- Captions: at most 4 words on screen at once, and make the number or key noun in each phrase stand out in a different colour.
+- Do not end on a half-sentence: finish on a full stop in the transcript, even if that makes the video a few seconds longer.
+
+Keep the current render as edits/meir-short-v1 (move or copy edits/meir-short to it; do not lose it). Write these as taste/rules.json (machine-readable, one entry per rule with an id, a plain-English line and its parameters) and add a short section to CLAUDE.md saying future edits must read taste/rules.json. Update tools/edit.py so it reads taste/rules.json and applies every rule, and say which rule did what in the report. Then render `meir-short` again with the rules on, so edits/meir-short/render.mp4 is the new version. Write edits/compare.md: v1 against v2 with the measured differences (duration, pauses, caption words on screen, first and last caption), and say honestly which rules visibly changed the result and which didn't. Check three frames from the new render.

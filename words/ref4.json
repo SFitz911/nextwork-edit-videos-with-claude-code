@@ -1,0 +1,1084 @@
+{
+ "source": "refs/ref5.mp4",
+ "model": "base.en",
+ "duration": 90.0005625,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.94,
+   "text": "The Gateway Station to have the lander that's going to land on the lunar surface dock there",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.54
+    },
+    {
+     "w": "Gateway",
+     "start": 0.54,
+     "end": 0.64
+    },
+    {
+     "w": "Station",
+     "start": 0.64,
+     "end": 1.46
+    },
+    {
+     "w": "to",
+     "start": 1.46,
+     "end": 1.96
+    },
+    {
+     "w": "have",
+     "start": 1.96,
+     "end": 2.16
+    },
+    {
+     "w": "the",
+     "start": 2.16,
+     "end": 2.34
+    },
+    {
+     "w": "lander",
+     "start": 2.34,
+     "end": 2.88
+    },
+    {
+     "w": "that's",
+     "start": 2.88,
+     "end": 2.98
+    },
+    {
+     "w": "going",
+     "start": 2.98,
+     "end": 3.1
+    },
+    {
+     "w": "to",
+     "start": 3.1,
+     "end": 3.16
+    },
+    {
+     "w": "land",
+     "start": 3.16,
+     "end": 3.3
+    },
+    {
+     "w": "on",
+     "start": 3.3,
+     "end": 3.42
+    },
+    {
+     "w": "the",
+     "start": 3.42,
+     "end": 3.5
+    },
+    {
+     "w": "lunar",
+     "start": 3.5,
+     "end": 3.62
+    },
+    {
+     "w": "surface",
+     "start": 3.62,
+     "end": 4.08
+    },
+    {
+     "w": "dock",
+     "start": 4.08,
+     "end": 6.66
+    },
+    {
+     "w": "there",
+     "start": 6.66,
+     "end": 6.94
+    }
+   ]
+  },
+  {
+   "start": 6.94,
+   "end": 7.26,
+   "text": "as well.",
+   "words": [
+    {
+     "w": "as",
+     "start": 6.94,
+     "end": 7.06
+    },
+    {
+     "w": "well.",
+     "start": 7.06,
+     "end": 7.26
+    }
+   ]
+  },
+  {
+   "start": 7.54,
+   "end": 11.18,
+   "text": "We'll transfer from the Orion through the Gateway on the lander and go actually go down",
+   "words": [
+    {
+     "w": "We'll",
+     "start": 7.54,
+     "end": 7.66
+    },
+    {
+     "w": "transfer",
+     "start": 7.66,
+     "end": 8.1
+    },
+    {
+     "w": "from",
+     "start": 8.1,
+     "end": 8.44
+    },
+    {
+     "w": "the",
+     "start": 8.44,
+     "end": 8.54
+    },
+    {
+     "w": "Orion",
+     "start": 8.54,
+     "end": 8.76
+    },
+    {
+     "w": "through",
+     "start": 8.76,
+     "end": 9.22
+    },
+    {
+     "w": "the",
+     "start": 9.22,
+     "end": 9.36
+    },
+    {
+     "w": "Gateway",
+     "start": 9.36,
+     "end": 9.56
+    },
+    {
+     "w": "on",
+     "start": 9.56,
+     "end": 9.88
+    },
+    {
+     "w": "the",
+     "start": 9.88,
+     "end": 10.04
+    },
+    {
+     "w": "lander",
+     "start": 10.04,
+     "end": 10.4
+    },
+    {
+     "w": "and",
+     "start": 10.4,
+     "end": 10.48
+    },
+    {
+     "w": "go",
+     "start": 10.48,
+     "end": 10.62
+    },
+    {
+     "w": "actually",
+     "start": 10.62,
+     "end": 10.78
+    },
+    {
+     "w": "go",
+     "start": 10.78,
+     "end": 10.98
+    },
+    {
+     "w": "down",
+     "start": 10.98,
+     "end": 11.18
+    }
+   ]
+  },
+  {
+   "start": 11.18,
+   "end": 12.4,
+   "text": "and do the mission on the lunar surface.",
+   "words": [
+    {
+     "w": "and",
+     "start": 11.18,
+     "end": 11.3
+    },
+    {
+     "w": "do",
+     "start": 11.3,
+     "end": 11.4
+    },
+    {
+     "w": "the",
+     "start": 11.4,
+     "end": 11.5
+    },
+    {
+     "w": "mission",
+     "start": 11.5,
+     "end": 11.68
+    },
+    {
+     "w": "on",
+     "start": 11.68,
+     "end": 11.82
+    },
+    {
+     "w": "the",
+     "start": 11.82,
+     "end": 11.9
+    },
+    {
+     "w": "lunar",
+     "start": 11.9,
+     "end": 12.02
+    },
+    {
+     "w": "surface.",
+     "start": 12.02,
+     "end": 12.4
+    }
+   ]
+  },
+  {
+   "start": 13.02,
+   "end": 16.98,
+   "text": "2024 is where we're going to put ACTIONS and\u30c9\u30e9 the next a next man on the moon with that system.",
+   "words": [
+    {
+     "w": "2024",
+     "start": 13.02,
+     "end": 13.38
+    },
+    {
+     "w": "is",
+     "start": 13.38,
+     "end": 13.74
+    },
+    {
+     "w": "where",
+     "start": 13.74,
+     "end": 13.82
+    },
+    {
+     "w": "we're",
+     "start": 13.82,
+     "end": 13.88
+    },
+    {
+     "w": "going",
+     "start": 13.88,
+     "end": 13.92
+    },
+    {
+     "w": "to",
+     "start": 13.92,
+     "end": 13.98
+    },
+    {
+     "w": "put",
+     "start": 13.98,
+     "end": 14.14
+    },
+    {
+     "w": "ACTIONS",
+     "start": 14.14,
+     "end": 14.4
+    },
+    {
+     "w": "and\u30c9\u30e9",
+     "start": 14.4,
+     "end": 15.22
+    },
+    {
+     "w": "the",
+     "start": 15.22,
+     "end": 15.22
+    },
+    {
+     "w": "next",
+     "start": 15.22,
+     "end": 15.34
+    },
+    {
+     "w": "a",
+     "start": 15.34,
+     "end": 15.62
+    },
+    {
+     "w": "next",
+     "start": 15.62,
+     "end": 15.7
+    },
+    {
+     "w": "man",
+     "start": 15.7,
+     "end": 15.7
+    },
+    {
+     "w": "on",
+     "start": 15.7,
+     "end": 15.84
+    },
+    {
+     "w": "the",
+     "start": 15.84,
+     "end": 15.94
+    },
+    {
+     "w": "moon",
+     "start": 15.94,
+     "end": 16.1
+    },
+    {
+     "w": "with",
+     "start": 16.1,
+     "end": 16.64
+    },
+    {
+     "w": "that",
+     "start": 16.64,
+     "end": 16.78
+    },
+    {
+     "w": "system.",
+     "start": 16.78,
+     "end": 16.98
+    }
+   ]
+  },
+  {
+   "start": 18.12,
+   "end": 19.5,
+   "text": "How does those folks get there?",
+   "words": [
+    {
+     "w": "How",
+     "start": 18.12,
+     "end": 18.22
+    },
+    {
+     "w": "does",
+     "start": 18.22,
+     "end": 18.4
+    },
+    {
+     "w": "those",
+     "start": 18.4,
+     "end": 18.58
+    },
+    {
+     "w": "folks",
+     "start": 18.58,
+     "end": 18.96
+    },
+    {
+     "w": "get",
+     "start": 18.96,
+     "end": 19.24
+    },
+    {
+     "w": "there?",
+     "start": 19.24,
+     "end": 19.5
+    }
+   ]
+  },
+  {
+   "start": 20.96,
+   "end": 21.32,
+   "text": "Right through Kentucky.",
+   "words": [
+    {
+     "w": "Right",
+     "start": 20.96,
+     "end": 20.96
+    },
+    {
+     "w": "through",
+     "start": 20.96,
+     "end": 21.14
+    },
+    {
+     "w": "Kentucky.",
+     "start": 21.14,
+     "end": 21.32
+    }
+   ]
+  },
+  {
+   "start": 22.5,
+   "end": 29.98,
+   "text": "We'veCEO's Vehntax,leaseapter suspic pregniox();merce vend conclud----------------------------------------------------------------",
+   "words": [
+    {
+     "w": "We'veCEO's",
+     "start": 22.5,
+     "end": 22.86
+    },
+    {
+     "w": "Vehntax",
+     "start": 22.86,
+     "end": 23.12
+    },
+    {
+     "w": ",leaseapter",
+     "start": 23.12,
+     "end": 23.92
+    },
+    {
+     "w": "suspic",
+     "start": 23.92,
+     "end": 24.54
+    },
+    {
+     "w": "pregniox();merce",
+     "start": 24.54,
+     "end": 29.14
+    },
+    {
+     "w": "vend",
+     "start": 29.14,
+     "end": 29.26
+    },
+    {
+     "w": "conclud----------------------------------------------------------------",
+     "start": 29.26,
+     "end": 29.98
+    }
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 34.66,
+   "text": "and technologies that allow the SLS to fly and launch the crew off of Earth.",
+   "words": [
+    {
+     "w": "and",
+     "start": 30.0,
+     "end": 30.68
+    },
+    {
+     "w": "technologies",
+     "start": 30.68,
+     "end": 31.58
+    },
+    {
+     "w": "that",
+     "start": 31.58,
+     "end": 32.24
+    },
+    {
+     "w": "allow",
+     "start": 32.24,
+     "end": 32.38
+    },
+    {
+     "w": "the",
+     "start": 32.38,
+     "end": 32.58
+    },
+    {
+     "w": "SLS",
+     "start": 32.58,
+     "end": 32.86
+    },
+    {
+     "w": "to",
+     "start": 32.86,
+     "end": 33.08
+    },
+    {
+     "w": "fly",
+     "start": 33.08,
+     "end": 33.3
+    },
+    {
+     "w": "and",
+     "start": 33.3,
+     "end": 33.54
+    },
+    {
+     "w": "launch",
+     "start": 33.54,
+     "end": 33.74
+    },
+    {
+     "w": "the",
+     "start": 33.74,
+     "end": 33.94
+    },
+    {
+     "w": "crew",
+     "start": 33.94,
+     "end": 34.14
+    },
+    {
+     "w": "off",
+     "start": 34.14,
+     "end": 34.32
+    },
+    {
+     "w": "of",
+     "start": 34.32,
+     "end": 34.42
+    },
+    {
+     "w": "Earth.",
+     "start": 34.42,
+     "end": 34.66
+    }
+   ]
+  },
+  {
+   "start": 35.38,
+   "end": 38.12,
+   "text": "You know a couple of the companies are doing stuff that's involved with solid rocket",
+   "words": [
+    {
+     "w": "You",
+     "start": 35.38,
+     "end": 35.38
+    },
+    {
+     "w": "know",
+     "start": 35.38,
+     "end": 35.48
+    },
+    {
+     "w": "a",
+     "start": 35.48,
+     "end": 35.56
+    },
+    {
+     "w": "couple",
+     "start": 35.56,
+     "end": 35.74
+    },
+    {
+     "w": "of",
+     "start": 35.74,
+     "end": 35.82
+    },
+    {
+     "w": "the",
+     "start": 35.82,
+     "end": 35.88
+    },
+    {
+     "w": "companies",
+     "start": 35.88,
+     "end": 36.36
+    },
+    {
+     "w": "are",
+     "start": 36.36,
+     "end": 36.7
+    },
+    {
+     "w": "doing",
+     "start": 36.7,
+     "end": 36.86
+    },
+    {
+     "w": "stuff",
+     "start": 36.86,
+     "end": 37.04
+    },
+    {
+     "w": "that's",
+     "start": 37.04,
+     "end": 37.22
+    },
+    {
+     "w": "involved",
+     "start": 37.22,
+     "end": 37.42
+    },
+    {
+     "w": "with",
+     "start": 37.42,
+     "end": 37.62
+    },
+    {
+     "w": "solid",
+     "start": 37.62,
+     "end": 37.88
+    },
+    {
+     "w": "rocket",
+     "start": 37.88,
+     "end": 38.12
+    }
+   ]
+  },
+  {
+   "start": 38.12,
+   "end": 41.94,
+   "text": "motorsWilson the propellants and the glues and the polymers that hold those together.",
+   "words": [
+    {
+     "w": "motorsWilson",
+     "start": 38.12,
+     "end": 38.74
+    },
+    {
+     "w": "the",
+     "start": 38.74,
+     "end": 38.78
+    },
+    {
+     "w": "propellants",
+     "start": 38.78,
+     "end": 39.36
+    },
+    {
+     "w": "and",
+     "start": 39.36,
+     "end": 39.56
+    },
+    {
+     "w": "the",
+     "start": 39.56,
+     "end": 39.66
+    },
+    {
+     "w": "glues",
+     "start": 39.66,
+     "end": 40.36
+    },
+    {
+     "w": "and",
+     "start": 40.36,
+     "end": 40.54
+    },
+    {
+     "w": "the",
+     "start": 40.54,
+     "end": 40.64
+    },
+    {
+     "w": "polymers",
+     "start": 40.64,
+     "end": 41.06
+    },
+    {
+     "w": "that",
+     "start": 41.06,
+     "end": 41.2
+    },
+    {
+     "w": "hold",
+     "start": 41.2,
+     "end": 41.38
+    },
+    {
+     "w": "those",
+     "start": 41.38,
+     "end": 41.54
+    },
+    {
+     "w": "together.",
+     "start": 41.54,
+     "end": 41.94
+    }
+   ]
+  },
+  {
+   "start": 42.9,
+   "end": 47.78,
+   "text": "Those are the two big, would look like candlesticks on the side of the SLS rocket and those",
+   "words": [
+    {
+     "w": "Those",
+     "start": 42.9,
+     "end": 43.3
+    },
+    {
+     "w": "are",
+     "start": 43.3,
+     "end": 43.44
+    },
+    {
+     "w": "the",
+     "start": 43.44,
+     "end": 43.52
+    },
+    {
+     "w": "two",
+     "start": 43.52,
+     "end": 43.72
+    },
+    {
+     "w": "big,",
+     "start": 43.72,
+     "end": 44.06
+    },
+    {
+     "w": "would",
+     "start": 44.4,
+     "end": 44.98
+    },
+    {
+     "w": "look",
+     "start": 44.98,
+     "end": 45.12
+    },
+    {
+     "w": "like",
+     "start": 45.12,
+     "end": 45.24
+    },
+    {
+     "w": "candlesticks",
+     "start": 45.24,
+     "end": 45.76
+    },
+    {
+     "w": "on",
+     "start": 45.76,
+     "end": 45.88
+    },
+    {
+     "w": "the",
+     "start": 45.88,
+     "end": 45.96
+    },
+    {
+     "w": "side",
+     "start": 45.96,
+     "end": 46.22
+    },
+    {
+     "w": "of",
+     "start": 46.22,
+     "end": 46.32
+    },
+    {
+     "w": "the",
+     "start": 46.32,
+     "end": 46.42
+    },
+    {
+     "w": "SLS",
+     "start": 46.42,
+     "end": 46.72
+    },
+    {
+     "w": "rocket",
+     "start": 46.72,
+     "end": 47.04
+    },
+    {
+     "w": "and",
+     "start": 47.04,
+     "end": 47.66
+    },
+    {
+     "w": "those",
+     "start": 47.66,
+     "end": 47.78
+    }
+   ]
+  },
+  {
+   "start": 47.78,
+   "end": 51.54,
+   "text": "things are over 3 million pounds of thrust each and then that's going to be added to",
+   "words": [
+    {
+     "w": "things",
+     "start": 47.78,
+     "end": 47.94
+    },
+    {
+     "w": "are",
+     "start": 47.94,
+     "end": 48.1
+    },
+    {
+     "w": "over",
+     "start": 48.1,
+     "end": 48.42
+    },
+    {
+     "w": "3",
+     "start": 48.42,
+     "end": 48.7
+    },
+    {
+     "w": "million",
+     "start": 48.7,
+     "end": 48.88
+    },
+    {
+     "w": "pounds",
+     "start": 48.88,
+     "end": 49.2
+    },
+    {
+     "w": "of",
+     "start": 49.2,
+     "end": 49.32
+    },
+    {
+     "w": "thrust",
+     "start": 49.32,
+     "end": 49.62
+    },
+    {
+     "w": "each",
+     "start": 49.62,
+     "end": 49.94
+    },
+    {
+     "w": "and",
+     "start": 49.94,
+     "end": 50.64
+    },
+    {
+     "w": "then",
+     "start": 50.64,
+     "end": 50.8
+    },
+    {
+     "w": "that's",
+     "start": 50.8,
+     "end": 50.94
+    },
+    {
+     "w": "going",
+     "start": 50.94,
+     "end": 51.06
+    },
+    {
+     "w": "to",
+     "start": 51.06,
+     "end": 51.08
+    },
+    {
+     "w": "be",
+     "start": 51.08,
+     "end": 51.14
+    },
+    {
+     "w": "added",
+     "start": 51.14,
+     "end": 51.36
+    },
+    {
+     "w": "to",
+     "start": 51.36,
+     "end": 51.54
+    }
+   ]
+  },
+  {
+   "start": 51.54,
+   "end": 56.06,
+   "text": "the four engines that are on the bottom of the main core stage on the orange tank that's",
+   "words": [
+    {
+     "w": "the",
+     "start": 51.54,
+     "end": 51.68
+    },
+    {
+     "w": "four",
+     "start": 51.68,
+     "end": 52.32
+    },
+    {
+     "w": "engines",
+     "start": 52.32,
+     "end": 52.6
+    },
+    {
+     "w": "that",
+     "start": 52.6,
+     "end": 52.84
+    },
+    {
+     "w": "are",
+     "start": 52.84,
+     "end": 52.92
+    },
+    {
+     "w": "on",
+     "start": 52.92,
+     "end": 53.02
+    },
+    {
+     "w": "the",
+     "start": 53.02,
+     "end": 53.1
+    },
+    {
+     "w": "bottom",
+     "start": 53.1,
+     "end": 53.32
+    },
+    {
+     "w": "of",
+     "start": 53.32,
+     "end": 53.42
+    },
+    {
+     "w": "the",
+     "start": 53.42,
+     "end": 53.5
+    },
+    {
+     "w": "main",
+     "start": 53.5,
+     "end": 53.66
+    },
+    {
+     "w": "core",
+     "start": 53.66,
+     "end": 53.88
+    },
+    {
+     "w": "stage",
+     "start": 53.88,
+     "end": 54.08
+    },
+    {
+     "w": "on",
+     "start": 54.08,
+     "end": 54.28
+    },
+    {
+     "w": "the",
+     "start": 54.28,
+     "end": 54.4
+    },
+    {
+     "w": "orange",
+     "start": 54.4,
+     "end": 55.5
+    },
+    {
+     "w": "tank",
+     "start": 55.5,
+     "end": 55.82
+    },
+    {
+     "w": "that's",
+     "start": 55.82,
+     "end": 56.06
+    }
+   ]
+  },
+  {
+   "start": 56.06,
+   "end": 56.46,
+   "text": "in the middle.",
+   "words": [
+    {
+     "w": "in",
+     "start": 56.06,
+     "end": 56.14
+    },
+    {
+     "w": "the",
+     "start": 56.14,
+     "end": 56.24
+    },
+    {
+     "w": "middle.",
+     "start": 56.24,
+     "end": 56.46
+    }
+   ]
+  },
+  {
+   "start": 76.18,
+   "end": 77.84,
+   "text": "That's what's going to propel the Orion and its service module out of gravity's clutches",
+   "words": [
+    {
+     "w": "That's",
+     "start": 76.18,
+     "end": 77.58
+    },
+    {
+     "w": "what's",
+     "start": 77.58,
+     "end": 77.58
+    },
+    {
+     "w": "going",
+     "start": 77.58,
+     "end": 77.58
+    },
+    {
+     "w": "to",
+     "start": 77.58,
+     "end": 77.58
+    },
+    {
+     "w": "propel",
+     "start": 77.58,
+     "end": 77.58
+    },
+    {
+     "w": "the",
+     "start": 77.58,
+     "end": 77.84
+    },
+    {
+     "w": "Orion",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "and",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "its",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "service",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "module",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "out",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "of",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "gravity's",
+     "start": 77.84,
+     "end": 77.84
+    },
+    {
+     "w": "clutches",
+     "start": 77.84,
+     "end": 77.84
+    }
+   ]
+  }
+ ]
+}

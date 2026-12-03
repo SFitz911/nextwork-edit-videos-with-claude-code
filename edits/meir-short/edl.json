@@ -1,0 +1,740 @@
+{
+  "name": "meir-short",
+  "source": "raw/meir.mp4",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 15.0,
+    "crop_src": {
+      "x": 328,
+      "y": 0,
+      "w": 304,
+      "h": 540
+    }
+  },
+  "targets_from_profile": {
+    "fps": 15.0,
+    "pause_trigger_s": 0.8,
+    "pause_target_s": 0.742,
+    "words_per_s": 2.2025,
+    "lufs": -24.3,
+    "lra": 3.5
+  },
+  "taste_rules": {
+    "file": "taste/rules.json",
+    "rules": {
+      "open_on_answer": {
+        "id": "open_on_answer",
+        "rule": "Open on the answer, not the question: if the clip starts with the interviewer's question, drop it.",
+        "params": {
+          "drop_leading_roles": [
+            "interviewer"
+          ],
+          "require_question_mark": true
+        }
+      },
+      "pause_floor_after_sentence": {
+        "id": "pause_floor_after_sentence",
+        "rule": "Never trim a pause that follows a sentence to less than 0.35 s; shortening is fine, strangling is not.",
+        "params": {
+          "min_silence_after_sentence_s": 0.35
+        }
+      },
+      "caption_max_words_on_screen": {
+        "id": "caption_max_words_on_screen",
+        "rule": "Captions: at most 4 words on screen at once.",
+        "params": {
+          "max_words": 4
+        }
+      },
+      "caption_key_word_colour": {
+        "id": "caption_key_word_colour",
+        "rule": "Captions: make the number or key noun in each phrase stand out in a different colour.",
+        "params": {
+          "highlight_colour_hex": "#FFD400",
+          "base_colour_hex": "#FFFFFF"
+        }
+      },
+      "end_on_full_stop": {
+        "id": "end_on_full_stop",
+        "rule": "Do not end on a half-sentence: finish on a full stop in the transcript, even if that makes the video a few seconds longer.",
+        "params": {
+          "max_extra_s": 6.0
+        }
+      }
+    },
+    "effects": [
+      {
+        "id": "open_on_answer",
+        "did": "dropped 1 leading interviewer passage(s) 87.04-99.98 s, so the clip opens on the answer at 101.56 s with the word \"Well,\""
+      },
+      {
+        "id": "pause_floor_after_sentence",
+        "did": "5 real silence(s) follow a sentence end in the output; 1 of them were trimmed, and the shortest trimmed one is 0.750 s (floor 0.35 s); shortest silence after a sentence overall: 0.220 s; the floor did not bind, because the profile target 0.742 s is above it, so every trim kept the target",
+        "sentence_silences_checked": 5,
+        "sentence_silences_trimmed": 1,
+        "min_trimmed_sentence_silence_s": 0.75,
+        "min_sentence_silence_s": 0.22,
+        "floor_binding": false
+      },
+      {
+        "id": "caption_max_words_on_screen",
+        "did": "max words on screen at once: 4 (limit 4); 36 caption(s), none overlapping",
+        "max_words_on_screen": 4
+      },
+      {
+        "id": "caption_key_word_colour",
+        "did": "highlighted one key word in 27 of 36 caption(s) in #FFD400; 9 caption(s) had no content word to highlight",
+        "highlighted_captions": 27
+      },
+      {
+        "id": "end_on_full_stop",
+        "did": "last kept word \"space.\" already ends on a full stop; nothing added",
+        "last_word": "space.",
+        "last_word_ends_sentence": true
+      }
+    ]
+  },
+  "passages": [
+    {
+      "label": "best answer: message for Maine's children",
+      "role": "answer",
+      "start": 101.56,
+      "end": 132.56,
+      "text": "Well, first of all, I'm really just excited to share this adventure with everybody. This is certainly nothing that I could have accomplished on my own and it really started back to the foundations of my childhood and my education right there in the state of Maine. And I think especially for the children watching it is really too important. It was very important to remember it doesn't matter where you come from or what specific aspects of your past are there. You can really do whatever it is that you want, whatever it is that you set your mind to as long as you put the work in and you remain dedicated to that."
+    },
+    {
+      "label": "closing line",
+      "role": "closing",
+      "start": 144.11,
+      "end": 146.75,
+      "text": "Okay, thanks very much. Can't wait to go back to Maine after space."
+    }
+  ],
+  "passages_dropped_by_rule": [
+    {
+      "label": "interviewer setup and question",
+      "role": "interviewer",
+      "start": 87.04,
+      "end": 99.98,
+      "text": "Many people across the US and especially here in Maine watching as you're going through this experience. Do you have any message in particular for your fellow mainers and the children especially who will be watching?"
+    }
+  ],
+  "kept_ranges": [
+    {
+      "src_start": 101.333,
+      "src_end": 132.933,
+      "out_start": 0.0,
+      "out_end": 31.6,
+      "duration_s": 31.6
+    },
+    {
+      "src_start": 143.733,
+      "src_end": 146.933,
+      "out_start": 31.6,
+      "out_end": 34.8,
+      "duration_s": 3.2
+    }
+  ],
+  "cuts": [
+    {
+      "src_start": 0.0,
+      "src_end": 87.04,
+      "duration_s": 87.04,
+      "kind": "outside_before",
+      "reason": "before the chosen passages (not part of the chosen answer)",
+      "removed_words": "You speak often of growing up in Northern Maine and Caribou. Tell me what you kind of, anything about that experience of growing up in Nort..."
+    },
+    {
+      "src_start": 87.04,
+      "src_end": 101.333,
+      "duration_s": 14.293,
+      "kind": "rule_open_on_answer",
+      "reason": "interviewer question dropped so the clip opens on the answer (taste rule open_on_answer); the silence before the answer is in this cut",
+      "removed_words": "Many people across the US and especially here in Maine watching as you're going through this experience. Do you have any message in particu..."
+    },
+    {
+      "src_start": 132.933,
+      "src_end": 143.733,
+      "duration_s": 10.8,
+      "kind": "passage_break",
+      "reason": "outside the chosen passages (interviewer remarks or other answers); 0.742 s of silence kept at the join",
+      "removed_words": "Well, thank you so much and best of luck with everything and we'll look forward to seeing you and you visit Maine next."
+    },
+    {
+      "src_start": 146.933,
+      "src_end": 150.0,
+      "duration_s": 3.067,
+      "kind": "outside_after",
+      "reason": "after the chosen passages (not part of the chosen answer)",
+      "removed_words": ""
+    }
+  ],
+  "filler_words_removed": [],
+  "filler_hits_in_transcript": [],
+  "captions": [
+    {
+      "index": 1,
+      "out_start": 0.227,
+      "out_end": 1.227,
+      "words": 4,
+      "text": "Well, first of all,",
+      "word_list": [
+        "Well,",
+        "first",
+        "of",
+        "all,"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 2,
+      "out_start": 1.247,
+      "out_end": 2.247,
+      "words": 4,
+      "text": "I'm really just excited",
+      "word_list": [
+        "I'm",
+        "really",
+        "just",
+        "excited"
+      ],
+      "key_word_index": 3,
+      "key_word": "excited"
+    },
+    {
+      "index": 3,
+      "out_start": 2.267,
+      "out_end": 3.307,
+      "words": 4,
+      "text": "to share this adventure",
+      "word_list": [
+        "to",
+        "share",
+        "this",
+        "adventure"
+      ],
+      "key_word_index": 3,
+      "key_word": "adventure"
+    },
+    {
+      "index": 4,
+      "out_start": 3.327,
+      "out_end": 4.235,
+      "words": 2,
+      "text": "with everybody.",
+      "word_list": [
+        "with",
+        "everybody."
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 5,
+      "out_start": 4.267,
+      "out_end": 5.167,
+      "words": 4,
+      "text": "This is certainly nothing",
+      "word_list": [
+        "This",
+        "is",
+        "certainly",
+        "nothing"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 6,
+      "out_start": 5.187,
+      "out_end": 5.707,
+      "words": 4,
+      "text": "that I could have",
+      "word_list": [
+        "that",
+        "I",
+        "could",
+        "have"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 7,
+      "out_start": 5.727,
+      "out_end": 6.827,
+      "words": 4,
+      "text": "accomplished on my own",
+      "word_list": [
+        "accomplished",
+        "on",
+        "my",
+        "own"
+      ],
+      "key_word_index": 0,
+      "key_word": "accomplished"
+    },
+    {
+      "index": 8,
+      "out_start": 6.847,
+      "out_end": 7.687,
+      "words": 4,
+      "text": "and it really started",
+      "word_list": [
+        "and",
+        "it",
+        "really",
+        "started"
+      ],
+      "key_word_index": 3,
+      "key_word": "started"
+    },
+    {
+      "index": 9,
+      "out_start": 7.707,
+      "out_end": 9.427,
+      "words": 4,
+      "text": "back to the foundations",
+      "word_list": [
+        "back",
+        "to",
+        "the",
+        "foundations"
+      ],
+      "key_word_index": 3,
+      "key_word": "foundations"
+    },
+    {
+      "index": 10,
+      "out_start": 9.447,
+      "out_end": 10.667,
+      "words": 4,
+      "text": "of my childhood and",
+      "word_list": [
+        "of",
+        "my",
+        "childhood",
+        "and"
+      ],
+      "key_word_index": 2,
+      "key_word": "childhood"
+    },
+    {
+      "index": 11,
+      "out_start": 10.687,
+      "out_end": 11.807,
+      "words": 4,
+      "text": "my education right there",
+      "word_list": [
+        "my",
+        "education",
+        "right",
+        "there"
+      ],
+      "key_word_index": 1,
+      "key_word": "education"
+    },
+    {
+      "index": 12,
+      "out_start": 11.827,
+      "out_end": 12.427,
+      "words": 4,
+      "text": "in the state of",
+      "word_list": [
+        "in",
+        "the",
+        "state",
+        "of"
+      ],
+      "key_word_index": 2,
+      "key_word": "state"
+    },
+    {
+      "index": 13,
+      "out_start": 12.447,
+      "out_end": 13.307,
+      "words": 1,
+      "text": "Maine.",
+      "word_list": [
+        "Maine."
+      ],
+      "key_word_index": 0,
+      "key_word": "Maine."
+    },
+    {
+      "index": 14,
+      "out_start": 13.327,
+      "out_end": 13.967,
+      "words": 4,
+      "text": "And I think especially",
+      "word_list": [
+        "And",
+        "I",
+        "think",
+        "especially"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 15,
+      "out_start": 13.987,
+      "out_end": 15.047,
+      "words": 4,
+      "text": "for the children watching",
+      "word_list": [
+        "for",
+        "the",
+        "children",
+        "watching"
+      ],
+      "key_word_index": 2,
+      "key_word": "children"
+    },
+    {
+      "index": 16,
+      "out_start": 15.067,
+      "out_end": 15.947,
+      "words": 4,
+      "text": "it is really too",
+      "word_list": [
+        "it",
+        "is",
+        "really",
+        "too"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 17,
+      "out_start": 15.967,
+      "out_end": 16.587,
+      "words": 1,
+      "text": "important.",
+      "word_list": [
+        "important."
+      ],
+      "key_word_index": 0,
+      "key_word": "important."
+    },
+    {
+      "index": 18,
+      "out_start": 16.607,
+      "out_end": 18.147,
+      "words": 4,
+      "text": "It was very important",
+      "word_list": [
+        "It",
+        "was",
+        "very",
+        "important"
+      ],
+      "key_word_index": 3,
+      "key_word": "important"
+    },
+    {
+      "index": 19,
+      "out_start": 18.167,
+      "out_end": 19.387,
+      "words": 4,
+      "text": "to remember it doesn't",
+      "word_list": [
+        "to",
+        "remember",
+        "it",
+        "doesn't"
+      ],
+      "key_word_index": 1,
+      "key_word": "remember"
+    },
+    {
+      "index": 20,
+      "out_start": 19.407,
+      "out_end": 20.087,
+      "words": 4,
+      "text": "matter where you come",
+      "word_list": [
+        "matter",
+        "where",
+        "you",
+        "come"
+      ],
+      "key_word_index": 0,
+      "key_word": "matter"
+    },
+    {
+      "index": 21,
+      "out_start": 20.107,
+      "out_end": 21.027,
+      "words": 2,
+      "text": "from or",
+      "word_list": [
+        "from",
+        "or"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 22,
+      "out_start": 21.047,
+      "out_end": 22.787,
+      "words": 4,
+      "text": "what specific aspects of",
+      "word_list": [
+        "what",
+        "specific",
+        "aspects",
+        "of"
+      ],
+      "key_word_index": 1,
+      "key_word": "specific"
+    },
+    {
+      "index": 23,
+      "out_start": 22.807,
+      "out_end": 23.967,
+      "words": 4,
+      "text": "your past are there.",
+      "word_list": [
+        "your",
+        "past",
+        "are",
+        "there."
+      ],
+      "key_word_index": 1,
+      "key_word": "past"
+    },
+    {
+      "index": 24,
+      "out_start": 23.987,
+      "out_end": 24.707,
+      "words": 4,
+      "text": "You can really do",
+      "word_list": [
+        "You",
+        "can",
+        "really",
+        "do"
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 25,
+      "out_start": 24.727,
+      "out_end": 25.647,
+      "words": 4,
+      "text": "whatever it is that",
+      "word_list": [
+        "whatever",
+        "it",
+        "is",
+        "that"
+      ],
+      "key_word_index": 0,
+      "key_word": "whatever"
+    },
+    {
+      "index": 26,
+      "out_start": 25.667,
+      "out_end": 26.467,
+      "words": 4,
+      "text": "you want, whatever it",
+      "word_list": [
+        "you",
+        "want,",
+        "whatever",
+        "it"
+      ],
+      "key_word_index": 2,
+      "key_word": "whatever"
+    },
+    {
+      "index": 27,
+      "out_start": 26.487,
+      "out_end": 26.907,
+      "words": 4,
+      "text": "is that you set",
+      "word_list": [
+        "is",
+        "that",
+        "you",
+        "set"
+      ],
+      "key_word_index": 3,
+      "key_word": "set"
+    },
+    {
+      "index": 28,
+      "out_start": 26.927,
+      "out_end": 28.287,
+      "words": 4,
+      "text": "your mind to as",
+      "word_list": [
+        "your",
+        "mind",
+        "to",
+        "as"
+      ],
+      "key_word_index": 1,
+      "key_word": "mind"
+    },
+    {
+      "index": 29,
+      "out_start": 28.307,
+      "out_end": 28.947,
+      "words": 4,
+      "text": "long as you put",
+      "word_list": [
+        "long",
+        "as",
+        "you",
+        "put"
+      ],
+      "key_word_index": 0,
+      "key_word": "long"
+    },
+    {
+      "index": 30,
+      "out_start": 28.967,
+      "out_end": 29.987,
+      "words": 4,
+      "text": "the work in and",
+      "word_list": [
+        "the",
+        "work",
+        "in",
+        "and"
+      ],
+      "key_word_index": 1,
+      "key_word": "work"
+    },
+    {
+      "index": 31,
+      "out_start": 30.007,
+      "out_end": 31.027,
+      "words": 4,
+      "text": "you remain dedicated to",
+      "word_list": [
+        "you",
+        "remain",
+        "dedicated",
+        "to"
+      ],
+      "key_word_index": 2,
+      "key_word": "dedicated"
+    },
+    {
+      "index": 32,
+      "out_start": 31.047,
+      "out_end": 31.947,
+      "words": 1,
+      "text": "that.",
+      "word_list": [
+        "that."
+      ],
+      "key_word_index": null,
+      "key_word": null
+    },
+    {
+      "index": 33,
+      "out_start": 31.977,
+      "out_end": 33.117,
+      "words": 4,
+      "text": "Okay, thanks very much.",
+      "word_list": [
+        "Okay,",
+        "thanks",
+        "very",
+        "much."
+      ],
+      "key_word_index": 1,
+      "key_word": "thanks"
+    },
+    {
+      "index": 34,
+      "out_start": 33.137,
+      "out_end": 33.697,
+      "words": 4,
+      "text": "Can't wait to go",
+      "word_list": [
+        "Can't",
+        "wait",
+        "to",
+        "go"
+      ],
+      "key_word_index": 1,
+      "key_word": "wait"
+    },
+    {
+      "index": 35,
+      "out_start": 33.717,
+      "out_end": 34.357,
+      "words": 4,
+      "text": "back to Maine after",
+      "word_list": [
+        "back",
+        "to",
+        "Maine",
+        "after"
+      ],
+      "key_word_index": 2,
+      "key_word": "Maine"
+    },
+    {
+      "index": 36,
+      "out_start": 34.377,
+      "out_end": 34.8,
+      "words": 1,
+      "text": "space.",
+      "word_list": [
+        "space."
+      ],
+      "key_word_index": 0,
+      "key_word": "space."
+    }
+  ],
+  "measured": {
+    "before": {
+      "width": 960,
+      "height": 540,
+      "fps": 15.0,
+      "duration_s": 150.0,
+      "audio_codec": "aac"
+    },
+    "after": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 15.0,
+      "duration_s": 34.8,
+      "audio_codec": "aac"
+    },
+    "loudness_before": {
+      "lufs_integrated": -18.4,
+      "lra_lu": 8.6,
+      "true_peak_dbtp": -2.7
+    },
+    "loudness_after": {
+      "lufs_integrated": -24.2,
+      "lra_lu": 1.8,
+      "true_peak_dbtp": -10.8
+    },
+    "loudnorm_input": {
+      "input_i": "-26.92",
+      "input_tp": "-10.34",
+      "input_lra": "1.60",
+      "input_thresh": "-37.01",
+      "output_i": "-24.39",
+      "output_tp": "-7.82",
+      "output_lra": "1.60",
+      "output_thresh": "-34.49",
+      "normalization_type": "dynamic",
+      "target_offset": "0.09",
+      "final_pass_normalization_type": "Linear"
+    }
+  }
+}

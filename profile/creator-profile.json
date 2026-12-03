@@ -1,0 +1,470 @@
+{
+  "tool": "tools/profile.py",
+  "refs": [
+    "ref1",
+    "ref2",
+    "ref3",
+    "ref4",
+    "ref5"
+  ],
+  "settings": {
+    "primary_scene_threshold": 0.3,
+    "scene_thresholds": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "pause_thresholds_s": [
+      0.4,
+      0.8,
+      1.5
+    ],
+    "noise_gap_s": 0.1,
+    "outlier_rules": {
+      "wpm_speech_span": [
+        "rel",
+        0.25
+      ],
+      "cuts_per_min": [
+        "rel",
+        0.25
+      ],
+      "pauses_over_0_8s_per_min": [
+        "rel",
+        0.5
+      ],
+      "lufs_integrated": [
+        "abs",
+        1.5
+      ],
+      "lra_lu": [
+        "abs",
+        2.0
+      ]
+    }
+  },
+  "per_reference": {
+    "ref1": {
+      "frame": {
+        "width": 960,
+        "height": 540,
+        "fps": 15.0
+      },
+      "duration_s": 90.0,
+      "speaking": {
+        "word_count": 230,
+        "speech_span_s": 76.0,
+        "wpm_speech_span": 181.58,
+        "wpm_clip": 153.33,
+        "gap_count": 229,
+        "gaps_exactly_zero": 217,
+        "overlapping_word_pairs": 0,
+        "pause_count": {
+          "over_0.4s": 8,
+          "over_0.8s": 4,
+          "over_1.5s": 0
+        },
+        "pauses_per_min": {
+          "over_0.4s_per_min": 6.316,
+          "over_0.8s_per_min": 3.158,
+          "over_1.5s_per_min": 0.0
+        },
+        "real_pause_count": 12,
+        "median_real_pause_s": 0.59,
+        "median_gap_s_all": 0.0,
+        "p90_gap_s_all": 0.0,
+        "raw_tokens": 232,
+        "punctuation_tokens_dropped": 2
+      },
+      "loudness": {
+        "lufs_integrated": -24.5,
+        "lra_lu": 3.5
+      },
+      "cuts": {
+        "primary_scene_threshold": 0.3,
+        "by_threshold": {
+          "0.1": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              2.8
+            ]
+          },
+          "0.2": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              2.8
+            ]
+          },
+          "0.3": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              2.8
+            ]
+          }
+        }
+      }
+    },
+    "ref2": {
+      "frame": {
+        "width": 960,
+        "height": 540,
+        "fps": 15.0
+      },
+      "duration_s": 90.0,
+      "speaking": {
+        "word_count": 183,
+        "speech_span_s": 89.79,
+        "wpm_speech_span": 122.29,
+        "wpm_clip": 122.0,
+        "gap_count": 182,
+        "gaps_exactly_zero": 166,
+        "overlapping_word_pairs": 0,
+        "pause_count": {
+          "over_0.4s": 9,
+          "over_0.8s": 5,
+          "over_1.5s": 2
+        },
+        "pauses_per_min": {
+          "over_0.4s_per_min": 6.014,
+          "over_0.8s_per_min": 3.341,
+          "over_1.5s_per_min": 1.336
+        },
+        "real_pause_count": 15,
+        "median_real_pause_s": 0.64,
+        "median_gap_s_all": 0.0,
+        "p90_gap_s_all": 0.0,
+        "raw_tokens": 183,
+        "punctuation_tokens_dropped": 0
+      },
+      "loudness": {
+        "lufs_integrated": -24.3,
+        "lra_lu": 3.3
+      },
+      "cuts": {
+        "primary_scene_threshold": 0.3,
+        "by_threshold": {
+          "0.1": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          },
+          "0.2": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          },
+          "0.3": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          }
+        }
+      }
+    },
+    "ref3": {
+      "frame": {
+        "width": 960,
+        "height": 540,
+        "fps": 15.0
+      },
+      "duration_s": 90.0,
+      "speaking": {
+        "word_count": 172,
+        "speech_span_s": 89.98,
+        "wpm_speech_span": 114.69,
+        "wpm_clip": 114.67,
+        "gap_count": 171,
+        "gaps_exactly_zero": 156,
+        "overlapping_word_pairs": 0,
+        "pause_count": {
+          "over_0.4s": 12,
+          "over_0.8s": 6,
+          "over_1.5s": 3
+        },
+        "pauses_per_min": {
+          "over_0.4s_per_min": 8.002,
+          "over_0.8s_per_min": 4.001,
+          "over_1.5s_per_min": 2.0
+        },
+        "real_pause_count": 15,
+        "median_real_pause_s": 0.68,
+        "median_gap_s_all": 0.0,
+        "p90_gap_s_all": 0.0,
+        "raw_tokens": 172,
+        "punctuation_tokens_dropped": 0
+      },
+      "loudness": {
+        "lufs_integrated": -22.3,
+        "lra_lu": 3.3
+      },
+      "cuts": {
+        "primary_scene_threshold": 0.3,
+        "by_threshold": {
+          "0.1": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          },
+          "0.2": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          },
+          "0.3": {
+            "cut_count": 0,
+            "cuts_per_min": 0.0,
+            "cut_times_s": []
+          }
+        }
+      }
+    },
+    "ref4": {
+      "frame": {
+        "width": 960,
+        "height": 540,
+        "fps": 15.0
+      },
+      "duration_s": 90.0,
+      "speaking": {
+        "word_count": 193,
+        "speech_span_s": 77.84,
+        "wpm_speech_span": 148.77,
+        "wpm_clip": 128.67,
+        "gap_count": 192,
+        "gaps_exactly_zero": 182,
+        "overlapping_word_pairs": 0,
+        "pause_count": {
+          "over_0.4s": 7,
+          "over_0.8s": 5,
+          "over_1.5s": 1
+        },
+        "pauses_per_min": {
+          "over_0.4s_per_min": 5.396,
+          "over_0.8s_per_min": 3.854,
+          "over_1.5s_per_min": 0.771
+        },
+        "real_pause_count": 9,
+        "median_real_pause_s": 0.96,
+        "median_gap_s_all": 0.0,
+        "p90_gap_s_all": 0.0,
+        "raw_tokens": 193,
+        "punctuation_tokens_dropped": 0
+      },
+      "loudness": {
+        "lufs_integrated": -27.2,
+        "lra_lu": 4.3
+      },
+      "cuts": {
+        "primary_scene_threshold": 0.3,
+        "by_threshold": {
+          "0.1": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              86.47
+            ]
+          },
+          "0.2": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              86.47
+            ]
+          },
+          "0.3": {
+            "cut_count": 1,
+            "cuts_per_min": 0.667,
+            "cut_times_s": [
+              86.47
+            ]
+          }
+        }
+      }
+    },
+    "ref5": {
+      "frame": {
+        "width": 960,
+        "height": 540,
+        "fps": 15.0
+      },
+      "duration_s": 90.0,
+      "speaking": {
+        "word_count": 106,
+        "speech_span_s": 68.08,
+        "wpm_speech_span": 93.42,
+        "wpm_clip": 70.67,
+        "gap_count": 105,
+        "gaps_exactly_zero": 98,
+        "overlapping_word_pairs": 0,
+        "pause_count": {
+          "over_0.4s": 5,
+          "over_0.8s": 4,
+          "over_1.5s": 3
+        },
+        "pauses_per_min": {
+          "over_0.4s_per_min": 4.407,
+          "over_0.8s_per_min": 3.525,
+          "over_1.5s_per_min": 2.644
+        },
+        "real_pause_count": 7,
+        "median_real_pause_s": 0.84,
+        "median_gap_s_all": 0.0,
+        "p90_gap_s_all": 0.0,
+        "raw_tokens": 106,
+        "punctuation_tokens_dropped": 0
+      },
+      "loudness": {
+        "lufs_integrated": -16.9,
+        "lra_lu": 10.3
+      },
+      "cuts": {
+        "primary_scene_threshold": 0.3,
+        "by_threshold": {
+          "0.1": {
+            "cut_count": 2,
+            "cuts_per_min": 1.333,
+            "cut_times_s": [
+              39.67,
+              84.73
+            ]
+          },
+          "0.2": {
+            "cut_count": 2,
+            "cuts_per_min": 1.333,
+            "cut_times_s": [
+              39.67,
+              84.73
+            ]
+          },
+          "0.3": {
+            "cut_count": 2,
+            "cuts_per_min": 1.333,
+            "cut_times_s": [
+              39.67,
+              84.73
+            ]
+          }
+        }
+      }
+    }
+  },
+  "average": {
+    "wpm_speech_span": 132.15,
+    "wpm_clip": 117.868,
+    "median_real_pause_s": 0.742,
+    "median_gap_s_all": 0.0,
+    "real_pause_count": 11.6,
+    "pauses_over_0_4s": 8.2,
+    "pauses_over_0_8s": 4.8,
+    "pauses_over_1_5s": 1.8,
+    "pauses_over_0_4s_per_min": 6.027,
+    "pauses_over_0_8s_per_min": 3.576,
+    "pauses_over_1_5s_per_min": 1.35,
+    "lufs_integrated": -23.04,
+    "lra_lu": 4.94,
+    "cuts_per_min": 0.533,
+    "cuts_per_min_at_0.1": 0.533,
+    "cuts_per_min_at_0.2": 0.533,
+    "cuts_per_min_at_0.3": 0.533,
+    "duration_s": 90.0,
+    "fps": 15.0
+  },
+  "median": {
+    "wpm_speech_span": 122.29,
+    "wpm_clip": 122.0,
+    "median_real_pause_s": 0.68,
+    "median_gap_s_all": 0.0,
+    "real_pause_count": 12,
+    "pauses_over_0_4s": 8,
+    "pauses_over_0_8s": 5,
+    "pauses_over_1_5s": 2,
+    "pauses_over_0_4s_per_min": 6.014,
+    "pauses_over_0_8s_per_min": 3.525,
+    "pauses_over_1_5s_per_min": 1.336,
+    "lufs_integrated": -24.3,
+    "lra_lu": 3.5,
+    "cuts_per_min": 0.667,
+    "cuts_per_min_at_0.1": 0.667,
+    "cuts_per_min_at_0.2": 0.667,
+    "cuts_per_min_at_0.3": 0.667,
+    "duration_s": 90.0,
+    "fps": 15.0
+  },
+  "outliers": {
+    "wpm_speech_span": {
+      "rule": "rel 0.25",
+      "flagged": [
+        {
+          "ref": "ref1",
+          "value": 181.58,
+          "median": 122.29,
+          "relative_dev": 0.485
+        }
+      ]
+    },
+    "cuts_per_min": {
+      "rule": "rel 0.25",
+      "flagged": [
+        {
+          "ref": "ref2",
+          "value": 0.0,
+          "median": 0.667,
+          "relative_dev": 1.0
+        },
+        {
+          "ref": "ref3",
+          "value": 0.0,
+          "median": 0.667,
+          "relative_dev": 1.0
+        },
+        {
+          "ref": "ref5",
+          "value": 1.333,
+          "median": 0.667,
+          "relative_dev": 0.999
+        }
+      ]
+    },
+    "pauses_over_0_8s_per_min": {
+      "rule": "rel 0.5",
+      "flagged": []
+    },
+    "lufs_integrated": {
+      "rule": "abs 1.5",
+      "flagged": [
+        {
+          "ref": "ref3",
+          "value": -22.3,
+          "median": -24.3,
+          "abs_dev": 2.0
+        },
+        {
+          "ref": "ref4",
+          "value": -27.2,
+          "median": -24.3,
+          "abs_dev": 2.9
+        },
+        {
+          "ref": "ref5",
+          "value": -16.9,
+          "median": -24.3,
+          "abs_dev": 7.4
+        }
+      ]
+    },
+    "lra_lu": {
+      "rule": "abs 2.0",
+      "flagged": [
+        {
+          "ref": "ref5",
+          "value": 10.3,
+          "median": 3.5,
+          "abs_dev": 6.8
+        }
+      ]
+    }
+  }
+}

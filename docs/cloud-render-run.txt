@@ -1,0 +1,12 @@
+Secret mission: render on GitHub Actions, free, from a private repo.
+
+Private repo : SFitz911/nextwork-edit-render-ci (private; holds raw/, words/, taste/, profile/, tools/ and .github/workflows/render.yml, no rendered edits)
+Workflow     : render (ubuntu-latest), triggered by the push to main
+Run id       : 47093022178, completed with success in 1m8s (job: 1m5s)
+Artifact     : render -> downloaded with: gh run download 47093022178 --name render
+Result       : edits/meir-short/cloud-render.mp4
+
+Checks on the downloaded file (ffprobe / ffmpeg ebur128):
+  size 1080x1920, duration 34.80 s, integrated loudness -24.2 LUFS
+The local render (edits/meir-short/render.mp4) has the same size, duration and loudness.
+The two files are not byte-identical (different ffmpeg build on the runner), so the comparison is by measurement, not by hash.

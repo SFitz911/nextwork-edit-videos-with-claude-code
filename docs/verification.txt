@@ -1,0 +1,5 @@
+$ rm -rf /tmp/evv && mkdir /tmp/evv && cp -r raw words taste profile tools /tmp/evv/ && (cd /tmp/evv && python3 tools/edit.py meir-short >/dev/null && ffprobe -v error -show_entries format=duration:stream=width,height -of csv=p=0 edits/meir-short/render.mp4 | tr '\n' ' ' | grep -q '1080,1920' && python3 -c "import subprocess;d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','edits/meir-short/render.mp4'],capture_output=True,text=True).stdout);assert abs(d-34.8)<0.3,d") && echo EDIT OK
+
+EDIT OK
+
+[exit code 0]

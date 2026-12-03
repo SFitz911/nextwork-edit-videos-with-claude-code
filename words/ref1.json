@@ -1,0 +1,1272 @@
+{
+ "source": "refs/ref1.mp4",
+ "model": "base.en",
+ "duration": 90.0005625,
+ "segments": [
+  {
+   "start": 13.97,
+   "end": 18.71,
+   "text": "iott.\u30c9 I'm going to jump right in because I know we have limited time. Doug you have !=",
+   "words": [
+    {
+     "w": "iott",
+     "start": 13.97,
+     "end": 14.33
+    },
+    {
+     "w": ".\u30c9",
+     "start": 14.33,
+     "end": 14.33
+    },
+    {
+     "w": "I'm",
+     "start": 14.33,
+     "end": 14.39
+    },
+    {
+     "w": "going",
+     "start": 14.39,
+     "end": 14.49
+    },
+    {
+     "w": "to",
+     "start": 14.49,
+     "end": 14.51
+    },
+    {
+     "w": "jump",
+     "start": 14.51,
+     "end": 14.73
+    },
+    {
+     "w": "right",
+     "start": 14.73,
+     "end": 14.93
+    },
+    {
+     "w": "in",
+     "start": 14.93,
+     "end": 15.07
+    },
+    {
+     "w": "because",
+     "start": 15.07,
+     "end": 15.25
+    },
+    {
+     "w": "I",
+     "start": 15.25,
+     "end": 15.33
+    },
+    {
+     "w": "know",
+     "start": 15.33,
+     "end": 15.49
+    },
+    {
+     "w": "we",
+     "start": 15.49,
+     "end": 15.61
+    },
+    {
+     "w": "have",
+     "start": 15.61,
+     "end": 15.77
+    },
+    {
+     "w": "limited",
+     "start": 15.77,
+     "end": 16.07
+    },
+    {
+     "w": "time.",
+     "start": 16.07,
+     "end": 16.49
+    },
+    {
+     "w": "Doug",
+     "start": 17.51,
+     "end": 17.97
+    },
+    {
+     "w": "you",
+     "start": 17.97,
+     "end": 18.29
+    },
+    {
+     "w": "have",
+     "start": 18.29,
+     "end": 18.53
+    },
+    {
+     "w": "!=",
+     "start": 18.53,
+     "end": 18.71
+    }
+   ]
+  },
+  {
+   "start": 18.71,
+   "end": 22.97,
+   "text": "had a jam pack for you to week. Training and preparing for this mission. You've been",
+   "words": [
+    {
+     "w": "had",
+     "start": 18.71,
+     "end": 18.89
+    },
+    {
+     "w": "a",
+     "start": 18.89,
+     "end": 19.03
+    },
+    {
+     "w": "jam",
+     "start": 19.03,
+     "end": 19.39
+    },
+    {
+     "w": "pack",
+     "start": 19.39,
+     "end": 19.75
+    },
+    {
+     "w": "for",
+     "start": 19.75,
+     "end": 20.03
+    },
+    {
+     "w": "you",
+     "start": 20.03,
+     "end": 20.13
+    },
+    {
+     "w": "to",
+     "start": 20.13,
+     "end": 20.29
+    },
+    {
+     "w": "week.",
+     "start": 20.29,
+     "end": 20.51
+    },
+    {
+     "w": "Training",
+     "start": 20.71,
+     "end": 21.17
+    },
+    {
+     "w": "and",
+     "start": 21.17,
+     "end": 21.45
+    },
+    {
+     "w": "preparing",
+     "start": 21.45,
+     "end": 21.73
+    },
+    {
+     "w": "for",
+     "start": 21.73,
+     "end": 22.13
+    },
+    {
+     "w": "this",
+     "start": 22.13,
+     "end": 22.21
+    },
+    {
+     "w": "mission.",
+     "start": 22.21,
+     "end": 22.53
+    },
+    {
+     "w": "You've",
+     "start": 22.65,
+     "end": 22.73
+    },
+    {
+     "w": "beenBesides",
+     "start": 22.73,
+     "end": 22.97
+    }
+   ]
+  },
+  {
+   "start": 22.97,
+   "end": 26.97,
+   "text": "Besides you've been shuttling between Texas, California, Florida. Can you describe for",
+   "words": [
+    {
+     "w": "you've",
+     "start": 22.97,
+     "end": 22.97
+    },
+    {
+     "w": "been",
+     "start": 22.97,
+     "end": 22.97
+    },
+    {
+     "w": "shuttling",
+     "start": 22.97,
+     "end": 23.21
+    },
+    {
+     "w": "between",
+     "start": 23.21,
+     "end": 23.43
+    },
+    {
+     "w": "Texas,",
+     "start": 23.43,
+     "end": 23.95
+    },
+    {
+     "w": "California,",
+     "start": 24.39,
+     "end": 24.75
+    },
+    {
+     "w": "Florida.",
+     "start": 25.03,
+     "end": 25.21
+    },
+    {
+     "w": "Can",
+     "start": 25.95,
+     "end": 26.01
+    },
+    {
+     "w": "you",
+     "start": 26.01,
+     "end": 26.13
+    },
+    {
+     "w": "describe",
+     "start": 26.13,
+     "end": 26.41
+    },
+    {
+     "w": "for",
+     "start": 26.41,
+     "end": 26.81
+    },
+    {
+     "w": "us",
+     "start": 26.81,
+     "end": 26.97
+    }
+   ]
+  },
+  {
+   "start": 26.97,
+   "end": 31.19,
+   "text": "us what the preparation for thisocument Dise mission has beenutical like and how it differs",
+   "words": [
+    {
+     "w": "what",
+     "start": 26.97,
+     "end": 27.23
+    },
+    {
+     "w": "the",
+     "start": 27.23,
+     "end": 27.37
+    },
+    {
+     "w": "preparation",
+     "start": 27.37,
+     "end": 27.69
+    },
+    {
+     "w": "for",
+     "start": 27.69,
+     "end": 28.27
+    },
+    {
+     "w": "thisocument",
+     "start": 28.27,
+     "end": 28.83
+    },
+    {
+     "w": "Dise",
+     "start": 28.83,
+     "end": 28.97
+    },
+    {
+     "w": "mission",
+     "start": 28.97,
+     "end": 29.09
+    },
+    {
+     "w": "has",
+     "start": 29.09,
+     "end": 29.27
+    },
+    {
+     "w": "beenutical",
+     "start": 29.27,
+     "end": 29.71
+    },
+    {
+     "w": "like",
+     "start": 29.71,
+     "end": 29.73
+    },
+    {
+     "w": "and",
+     "start": 29.73,
+     "end": 29.87
+    },
+    {
+     "w": "how",
+     "start": 29.87,
+     "end": 30.09
+    },
+    {
+     "w": "it",
+     "start": 30.09,
+     "end": 30.29
+    },
+    {
+     "w": "differs",
+     "start": 30.29,
+     "end": 30.67
+    },
+    {
+     "w": "from",
+     "start": 30.67,
+     "end": 31.19
+    }
+   ]
+  },
+  {
+   "start": 31.19,
+   "end": 37.83,
+   "text": "from missions of the past? That's a great question. Hello Rachel. I think the differences",
+   "words": [
+    {
+     "w": "missions",
+     "start": 31.19,
+     "end": 31.41
+    },
+    {
+     "w": "of",
+     "start": 31.41,
+     "end": 31.71
+    },
+    {
+     "w": "the",
+     "start": 31.71,
+     "end": 31.79
+    },
+    {
+     "w": "past?",
+     "start": 31.79,
+     "end": 32.01
+    },
+    {
+     "w": "That's",
+     "start": 32.89,
+     "end": 33.35
+    },
+    {
+     "w": "a",
+     "start": 33.35,
+     "end": 33.41
+    },
+    {
+     "w": "great",
+     "start": 33.41,
+     "end": 33.55
+    },
+    {
+     "w": "question.",
+     "start": 33.55,
+     "end": 33.95
+    },
+    {
+     "w": "Hello",
+     "start": 34.39,
+     "end": 34.85
+    },
+    {
+     "w": "Rachel.",
+     "start": 34.85,
+     "end": 35.05
+    },
+    {
+     "w": "I",
+     "start": 36.21,
+     "end": 36.67
+    },
+    {
+     "w": "think",
+     "start": 36.67,
+     "end": 36.83
+    },
+    {
+     "w": "the",
+     "start": 36.83,
+     "end": 37.11
+    },
+    {
+     "w": "differences",
+     "start": 37.11,
+     "end": 37.83
+    }
+   ]
+  },
+  {
+   "start": 37.83,
+   "end": 42.47,
+   "text": "for this mission is in a senseShipping you know when we trained for shuttle missions",
+   "words": [
+    {
+     "w": "for",
+     "start": 37.83,
+     "end": 38.25
+    },
+    {
+     "w": "this",
+     "start": 38.25,
+     "end": 38.49
+    },
+    {
+     "w": "mission",
+     "start": 38.49,
+     "end": 38.95
+    },
+    {
+     "w": "is",
+     "start": 38.95,
+     "end": 39.19
+    },
+    {
+     "w": "in",
+     "start": 39.19,
+     "end": 40.17
+    },
+    {
+     "w": "a",
+     "start": 40.17,
+     "end": 40.31
+    },
+    {
+     "w": "senseShipping",
+     "start": 40.31,
+     "end": 41.03
+    },
+    {
+     "w": "you",
+     "start": 41.03,
+     "end": 41.05
+    },
+    {
+     "w": "know",
+     "start": 41.05,
+     "end": 41.13
+    },
+    {
+     "w": "when",
+     "start": 41.13,
+     "end": 41.27
+    },
+    {
+     "w": "we",
+     "start": 41.27,
+     "end": 41.43
+    },
+    {
+     "w": "trained",
+     "start": 41.43,
+     "end": 41.75
+    },
+    {
+     "w": "for",
+     "start": 41.75,
+     "end": 41.99
+    },
+    {
+     "w": "shuttle",
+     "start": 41.99,
+     "end": 42.19
+    },
+    {
+     "w": "missions",
+     "start": 42.19,
+     "end": 42.47
+    }
+   ]
+  },
+  {
+   "start": 42.47,
+   "end": 49.19,
+   "text": "the training was very very regimented and established because we were flying some of",
+   "words": [
+    {
+     "w": "the",
+     "start": 42.47,
+     "end": 43.01
+    },
+    {
+     "w": "training",
+     "start": 43.01,
+     "end": 43.95
+    },
+    {
+     "w": "was",
+     "start": 43.95,
+     "end": 44.31
+    },
+    {
+     "w": "very",
+     "start": 44.31,
+     "end": 44.85
+    },
+    {
+     "w": "very",
+     "start": 44.85,
+     "end": 45.33
+    },
+    {
+     "w": "regimented",
+     "start": 45.33,
+     "end": 46.31
+    },
+    {
+     "w": "and",
+     "start": 46.31,
+     "end": 46.53
+    },
+    {
+     "w": "established",
+     "start": 46.53,
+     "end": 46.83
+    },
+    {
+     "w": "because",
+     "start": 46.83,
+     "end": 47.41
+    },
+    {
+     "w": "we",
+     "start": 47.41,
+     "end": 47.65
+    },
+    {
+     "w": "were",
+     "start": 47.65,
+     "end": 47.91
+    },
+    {
+     "w": "flying",
+     "start": 47.91,
+     "end": 48.55
+    },
+    {
+     "w": "some",
+     "start": 48.55,
+     "end": 49.09
+    },
+    {
+     "w": "of",
+     "start": 49.09,
+     "end": 49.19
+    }
+   ]
+  },
+  {
+   "start": 49.19,
+   "end": 54.93,
+   "text": "the later missions on shuttle so we knew exactly what we would be doing for every",
+   "words": [
+    {
+     "w": "the",
+     "start": 49.19,
+     "end": 49.27
+    },
+    {
+     "w": "later",
+     "start": 49.27,
+     "end": 49.47
+    },
+    {
+     "w": "missions",
+     "start": 49.47,
+     "end": 49.69
+    },
+    {
+     "w": "on",
+     "start": 49.69,
+     "end": 50.03
+    },
+    {
+     "w": "shuttle",
+     "start": 50.03,
+     "end": 50.29
+    },
+    {
+     "w": "so",
+     "start": 50.29,
+     "end": 50.73
+    },
+    {
+     "w": "we",
+     "start": 50.73,
+     "end": 51.55
+    },
+    {
+     "w": "knew",
+     "start": 51.55,
+     "end": 51.73
+    },
+    {
+     "w": "exactly",
+     "start": 51.73,
+     "end": 52.21
+    },
+    {
+     "w": "what",
+     "start": 52.21,
+     "end": 52.69
+    },
+    {
+     "w": "we",
+     "start": 52.69,
+     "end": 52.85
+    },
+    {
+     "w": "would",
+     "start": 52.85,
+     "end": 53.09
+    },
+    {
+     "w": "be",
+     "start": 53.09,
+     "end": 53.75
+    },
+    {
+     "w": "doing",
+     "start": 53.75,
+     "end": 54.07
+    },
+    {
+     "w": "for",
+     "start": 54.07,
+     "end": 54.51
+    },
+    {
+     "w": "every",
+     "start": 54.51,
+     "end": 54.93
+    }
+   ]
+  },
+  {
+   "start": 54.93,
+   "end": 60.25,
+   "text": "training event and then for this mission inALSE Bob and I have helped to kind of",
+   "words": [
+    {
+     "w": "training",
+     "start": 54.93,
+     "end": 55.39
+    },
+    {
+     "w": "event",
+     "start": 55.39,
+     "end": 55.73
+    },
+    {
+     "w": "and",
+     "start": 55.73,
+     "end": 56.09
+    },
+    {
+     "w": "then",
+     "start": 56.09,
+     "end": 56.23
+    },
+    {
+     "w": "for",
+     "start": 56.23,
+     "end": 57.11
+    },
+    {
+     "w": "this",
+     "start": 57.11,
+     "end": 57.37
+    },
+    {
+     "w": "mission",
+     "start": 57.37,
+     "end": 57.77
+    },
+    {
+     "w": "inALSE",
+     "start": 57.77,
+     "end": 58.09
+    },
+    {
+     "w": "Bob",
+     "start": 58.09,
+     "end": 58.53
+    },
+    {
+     "w": "and",
+     "start": 58.53,
+     "end": 58.73
+    },
+    {
+     "w": "I",
+     "start": 58.73,
+     "end": 58.87
+    },
+    {
+     "w": "have",
+     "start": 58.87,
+     "end": 59.05
+    },
+    {
+     "w": "helped",
+     "start": 59.05,
+     "end": 59.61
+    },
+    {
+     "w": "to",
+     "start": 59.61,
+     "end": 59.93
+    },
+    {
+     "w": "kind",
+     "start": 59.93,
+     "end": 60.13
+    },
+    {
+     "w": "of",
+     "start": 60.13,
+     "end": 60.25
+    }
+   ]
+  },
+  {
+   "start": 60.25,
+   "end": 65.71,
+   "text": "create the training that would be required to fly the crew dragon to ISS and back.",
+   "words": [
+    {
+     "w": "create",
+     "start": 60.25,
+     "end": 60.63
+    },
+    {
+     "w": "the",
+     "start": 60.63,
+     "end": 61.13
+    },
+    {
+     "w": "training",
+     "start": 61.13,
+     "end": 61.43
+    },
+    {
+     "w": "that",
+     "start": 61.43,
+     "end": 61.77
+    },
+    {
+     "w": "would",
+     "start": 61.77,
+     "end": 61.93
+    },
+    {
+     "w": "be",
+     "start": 61.93,
+     "end": 62.11
+    },
+    {
+     "w": "required",
+     "start": 62.11,
+     "end": 62.45
+    },
+    {
+     "w": "to",
+     "start": 62.45,
+     "end": 62.79
+    },
+    {
+     "w": "fly",
+     "start": 62.79,
+     "end": 63.01
+    },
+    {
+     "w": "the",
+     "start": 63.01,
+     "end": 64.15
+    },
+    {
+     "w": "crew",
+     "start": 64.15,
+     "end": 64.33
+    },
+    {
+     "w": "dragon",
+     "start": 64.33,
+     "end": 64.63
+    },
+    {
+     "w": "to",
+     "start": 64.63,
+     "end": 64.93
+    },
+    {
+     "w": "ISS",
+     "start": 64.93,
+     "end": 65.19
+    },
+    {
+     "w": "and",
+     "start": 65.19,
+     "end": 65.55
+    },
+    {
+     "w": "back.",
+     "start": 65.55,
+     "end": 65.71
+    }
+   ]
+  },
+  {
+   "start": 65.71,
+   "end": 69.79,
+   "text": "So part of it has been very much a developmental effort and a collaboration",
+   "words": [
+    {
+     "w": "So",
+     "start": 65.71,
+     "end": 66.11
+    },
+    {
+     "w": "part",
+     "start": 66.11,
+     "end": 66.67
+    },
+    {
+     "w": "of",
+     "start": 66.67,
+     "end": 66.85
+    },
+    {
+     "w": "it",
+     "start": 66.85,
+     "end": 66.95
+    },
+    {
+     "w": "has",
+     "start": 66.95,
+     "end": 67.07
+    },
+    {
+     "w": "been",
+     "start": 67.07,
+     "end": 67.29
+    },
+    {
+     "w": "very",
+     "start": 67.29,
+     "end": 67.61
+    },
+    {
+     "w": "much",
+     "start": 67.61,
+     "end": 67.85
+    },
+    {
+     "w": "a",
+     "start": 67.85,
+     "end": 67.99
+    },
+    {
+     "w": "developmental",
+     "start": 67.99,
+     "end": 68.37
+    },
+    {
+     "w": "effort",
+     "start": 68.37,
+     "end": 69.05
+    },
+    {
+     "w": "and",
+     "start": 69.05,
+     "end": 69.39
+    },
+    {
+     "w": "a",
+     "start": 69.39,
+     "end": 69.47
+    },
+    {
+     "w": "collaboration",
+     "start": 69.47,
+     "end": 69.79
+    }
+   ]
+  },
+  {
+   "start": 69.79,
+   "end": 75.83,
+   "text": "with the teams both at NASA and at SpaceX to build the training and what training",
+   "words": [
+    {
+     "w": "with",
+     "start": 69.79,
+     "end": 70.31
+    },
+    {
+     "w": "the",
+     "start": 70.31,
+     "end": 70.47
+    },
+    {
+     "w": "teams",
+     "start": 70.47,
+     "end": 70.75
+    },
+    {
+     "w": "both",
+     "start": 70.75,
+     "end": 71.09
+    },
+    {
+     "w": "at",
+     "start": 71.09,
+     "end": 71.25
+    },
+    {
+     "w": "NASA",
+     "start": 71.25,
+     "end": 71.43
+    },
+    {
+     "w": "and",
+     "start": 71.43,
+     "end": 71.67
+    },
+    {
+     "w": "at",
+     "start": 71.67,
+     "end": 71.77
+    },
+    {
+     "w": "SpaceX",
+     "start": 71.77,
+     "end": 72.03
+    },
+    {
+     "w": "to",
+     "start": 72.03,
+     "end": 72.59
+    },
+    {
+     "w": "build",
+     "start": 72.59,
+     "end": 73.61
+    },
+    {
+     "w": "the",
+     "start": 73.61,
+     "end": 73.85
+    },
+    {
+     "w": "training",
+     "start": 73.85,
+     "end": 74.13
+    },
+    {
+     "w": "and",
+     "start": 74.13,
+     "end": 74.43
+    },
+    {
+     "w": "what",
+     "start": 74.43,
+     "end": 75.33
+    },
+    {
+     "w": "training",
+     "start": 75.33,
+     "end": 75.83
+    }
+   ]
+  },
+  {
+   "start": 76.63,
+   "end": 80.71,
+   "text": "scenarios we would need to be successful and to be able to fly the vehicle properly.",
+   "words": [
+    {
+     "w": "scenarios",
+     "start": 76.63,
+     "end": 77.11
+    },
+    {
+     "w": "we",
+     "start": 77.11,
+     "end": 77.47
+    },
+    {
+     "w": "would",
+     "start": 77.47,
+     "end": 77.67
+    },
+    {
+     "w": "need",
+     "start": 77.67,
+     "end": 77.91
+    },
+    {
+     "w": "to",
+     "start": 77.91,
+     "end": 78.21
+    },
+    {
+     "w": "be",
+     "start": 78.21,
+     "end": 78.35
+    },
+    {
+     "w": "successful",
+     "start": 78.35,
+     "end": 78.69
+    },
+    {
+     "w": "and",
+     "start": 78.69,
+     "end": 79.07
+    },
+    {
+     "w": "to",
+     "start": 79.07,
+     "end": 79.21
+    },
+    {
+     "w": "be",
+     "start": 79.21,
+     "end": 79.33
+    },
+    {
+     "w": "able",
+     "start": 79.33,
+     "end": 79.47
+    },
+    {
+     "w": "to",
+     "start": 79.47,
+     "end": 79.61
+    },
+    {
+     "w": "fly",
+     "start": 79.61,
+     "end": 79.81
+    },
+    {
+     "w": "the",
+     "start": 79.81,
+     "end": 79.99
+    },
+    {
+     "w": "vehicle",
+     "start": 79.99,
+     "end": 80.33
+    },
+    {
+     "w": "properly.",
+     "start": 80.33,
+     "end": 80.71
+    }
+   ]
+  },
+  {
+   "start": 81.73,
+   "end": 85.99,
+   "text": "And so it's been kind of a little bit of a mix of a lot of different things",
+   "words": [
+    {
+     "w": "And",
+     "start": 81.73,
+     "end": 81.77
+    },
+    {
+     "w": "so",
+     "start": 81.77,
+     "end": 82.01
+    },
+    {
+     "w": "it's",
+     "start": 82.01,
+     "end": 82.71
+    },
+    {
+     "w": "been",
+     "start": 82.71,
+     "end": 82.91
+    },
+    {
+     "w": "kind",
+     "start": 82.91,
+     "end": 83.21
+    },
+    {
+     "w": "of",
+     "start": 83.21,
+     "end": 83.39
+    },
+    {
+     "w": "a",
+     "start": 83.39,
+     "end": 83.49
+    },
+    {
+     "w": "little",
+     "start": 83.49,
+     "end": 83.75
+    },
+    {
+     "w": "bit",
+     "start": 83.75,
+     "end": 83.95
+    },
+    {
+     "w": "of",
+     "start": 83.95,
+     "end": 84.09
+    },
+    {
+     "w": "a",
+     "start": 84.09,
+     "end": 84.17
+    },
+    {
+     "w": "mix",
+     "start": 84.17,
+     "end": 84.39
+    },
+    {
+     "w": "of",
+     "start": 84.39,
+     "end": 84.65
+    },
+    {
+     "w": "a",
+     "start": 84.65,
+     "end": 84.79
+    },
+    {
+     "w": "lot",
+     "start": 84.79,
+     "end": 85.03
+    },
+    {
+     "w": "of",
+     "start": 85.03,
+     "end": 85.13
+    },
+    {
+     "w": "different",
+     "start": 85.13,
+     "end": 85.55
+    },
+    {
+     "w": "things",
+     "start": 85.55,
+     "end": 85.99
+    }
+   ]
+  },
+  {
+   "start": 85.99,
+   "end": 89.97,
+   "text": "as far as that goes not only developing the training but also developing the training",
+   "words": [
+    {
+     "w": "as",
+     "start": 85.99,
+     "end": 86.21
+    },
+    {
+     "w": "far",
+     "start": 86.21,
+     "end": 86.37
+    },
+    {
+     "w": "as",
+     "start": 86.37,
+     "end": 86.53
+    },
+    {
+     "w": "that",
+     "start": 86.53,
+     "end": 86.63
+    },
+    {
+     "w": "goes",
+     "start": 86.63,
+     "end": 86.97
+    },
+    {
+     "w": "not",
+     "start": 86.97,
+     "end": 87.83
+    },
+    {
+     "w": "only",
+     "start": 87.83,
+     "end": 88.01
+    },
+    {
+     "w": "developing",
+     "start": 88.01,
+     "end": 88.45
+    },
+    {
+     "w": "the",
+     "start": 88.45,
+     "end": 88.87
+    },
+    {
+     "w": "training",
+     "start": 88.87,
+     "end": 89.13
+    },
+    {
+     "w": "but",
+     "start": 89.13,
+     "end": 89.43
+    },
+    {
+     "w": "also",
+     "start": 89.43,
+     "end": 89.69
+    },
+    {
+     "w": "developing",
+     "start": 89.69,
+     "end": 89.93
+    },
+    {
+     "w": "the",
+     "start": 89.93,
+     "end": 89.93
+    },
+    {
+     "w": "training",
+     "start": 89.93,
+     "end": 89.97
+    }
+   ]
+  }
+ ]
+}

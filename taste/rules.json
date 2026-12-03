@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "owner": "creator taste (my judgement, in my words)",
+  "note": "tools/edit.py reads this file and applies every rule. A rule id that edit.py does not implement is an error, not a skip.",
+  "rules": [
+    {
+      "id": "open_on_answer",
+      "rule": "Open on the answer, not the question: if the clip starts with the interviewer's question, drop it.",
+      "params": {
+        "drop_leading_roles": ["interviewer"],
+        "require_question_mark": true
+      }
+    },
+    {
+      "id": "pause_floor_after_sentence",
+      "rule": "Never trim a pause that follows a sentence to less than 0.35 s; shortening is fine, strangling is not.",
+      "params": {
+        "min_silence_after_sentence_s": 0.35
+      }
+    },
+    {
+      "id": "caption_max_words_on_screen",
+      "rule": "Captions: at most 4 words on screen at once.",
+      "params": {
+        "max_words": 4
+      }
+    },
+    {
+      "id": "caption_key_word_colour",
+      "rule": "Captions: make the number or key noun in each phrase stand out in a different colour.",
+      "params": {
+        "highlight_colour_hex": "#FFD400",
+        "base_colour_hex": "#FFFFFF"
+      }
+    },
+    {
+      "id": "end_on_full_stop",
+      "rule": "Do not end on a half-sentence: finish on a full stop in the transcript, even if that makes the video a few seconds longer.",
+      "params": {
+        "max_extra_s": 6.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "name": "meir-short",
+  "source": "raw/meir.mp4",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 15.0,
+    "crop_src": {
+      "x": 328,
+      "y": 0,
+      "w": 304,
+      "h": 540
+    }
+  },
+  "targets_from_profile": {
+    "fps": 15.0,
+    "pause_trigger_s": 0.8,
+    "pause_target_s": 0.742,
+    "words_per_s": 2.2025,
+    "lufs": -24.3,
+    "lra": 3.5
+  },
+  "passages": [
+    {
+      "label": "interviewer setup and question",
+      "start": 87.04,
+      "end": 99.98,
+      "text": "Many people across the US and especially here in Maine watching as you're going through this experience. Do you have any message in particular for your fellow mainers and the children especially who will be watching?"
+    },
+    {
+      "label": "best answer: message for Maine's children",
+      "start": 101.56,
+      "end": 132.56,
+      "text": "Well, first of all, I'm really just excited to share this adventure with everybody. This is certainly nothing that I could have accomplished on my own and it really started back to the foundations of my childhood and my education right there in the state of Maine. And I think especially for the children watching it is really too important. It was very important to remember it doesn't matter where you come from or what specific aspects of your past are there. You can really do whatever it is that you want, whatever it is that you set your mind to as long as you put the work in and you remain dedicated to that."
+    },
+    {
+      "label": "closing line",
+      "start": 144.11,
+      "end": 146.75,
+      "text": "Okay, thanks very much. Can't wait to go back to Maine after space."
+    }
+  ],
+  "kept_ranges": [
+    {
+      "src_start": 86.867,
+      "src_end": 100.333,
+      "out_start": 0.0,
+      "out_end": 13.467,
+      "duration_s": 13.467
+    },
+    {
+      "src_start": 101.2,
+      "src_end": 132.933,
+      "out_start": 13.467,
+      "out_end": 45.2,
+      "duration_s": 31.733
+    },
+    {
+      "src_start": 143.733,
+      "src_end": 146.933,
+      "out_start": 45.2,
+      "out_end": 48.4,
+      "duration_s": 3.2
+    }
+  ],
+  "cuts": [
+    {
+      "src_start": 0.0,
+      "src_end": 86.867,
+      "duration_s": 86.867,
+      "kind": "outside_before",
+      "reason": "before the chosen passages (not part of the chosen answer)",
+      "removed_words": "You speak often of growing up in Northern Maine and Caribou. Tell me what you kind of, anything about that experience of growing up in Nort..."
+    },
+    {
+      "src_start": 100.333,
+      "src_end": 101.2,
+      "duration_s": 0.867,
+      "kind": "pause_trim",
+      "reason": "silence of 1.58 s between \"watching?\" and \"Well,\" shortened to 0.742 s (profile pause target)",
+      "removed_words": ""
+    },
+    {
+      "src_start": 132.933,
+      "src_end": 143.733,
+      "duration_s": 10.8,
+      "kind": "passage_break",
+      "reason": "outside the chosen passages (interviewer remarks or other answers); 0.742 s of silence kept at the join",
+      "removed_words": "Well, thank you so much and best of luck with everything and we'll look forward to seeing you and you visit Maine next."
+    },
+    {
+      "src_start": 146.933,
+      "src_end": 150.0,
+      "duration_s": 3.067,
+      "kind": "outside_after",
+      "reason": "after the chosen passages (not part of the chosen answer)",
+      "removed_words": ""
+    }
+  ],
+  "filler_words_removed": [],
+  "filler_hits_in_transcript": [],
+  "captions": [
+    {
+      "index": 1,
+      "out_start": 0.173,
+      "out_end": 2.493,
+      "words": 4,
+      "text": "Many people across the"
+    },
+    {
+      "index": 2,
+      "out_start": 2.513,
+      "out_end": 3.413,
+      "words": 4,
+      "text": "US and especially here"
+    },
+    {
+      "index": 3,
+      "out_start": 3.433,
+      "out_end": 4.313,
+      "words": 2,
+      "text": "in Maine"
+    },
+    {
+      "index": 4,
+      "out_start": 4.333,
+      "out_end": 5.793,
+      "words": 4,
+      "text": "watching as you're going"
+    },
+    {
+      "index": 5,
+      "out_start": 5.813,
+      "out_end": 6.473,
+      "words": 3,
+      "text": "through this experience."
+    },
+    {
+      "index": 6,
+      "out_start": 6.493,
+      "out_end": 7.113,
+      "words": 4,
+      "text": "Do you have any"
+    },
+    {
+      "index": 7,
+      "out_start": 7.133,
+      "out_end": 8.513,
+      "words": 2,
+      "text": "message in"
+    },
+    {
+      "index": 8,
+      "out_start": 8.533,
+      "out_end": 10.153,
+      "words": 3,
+      "text": "particular for your"
+    },
+    {
+      "index": 9,
+      "out_start": 10.173,
+      "out_end": 11.113,
+      "words": 4,
+      "text": "fellow mainers and the"
+    },
+    {
+      "index": 10,
+      "out_start": 11.133,
+      "out_end": 12.293,
+      "words": 4,
+      "text": "children especially who will"
+    },
+    {
+      "index": 11,
+      "out_start": 12.313,
+      "out_end": 13.221,
+      "words": 2,
+      "text": "be watching?"
+    },
+    {
+      "index": 12,
+      "out_start": 13.827,
+      "out_end": 14.827,
+      "words": 4,
+      "text": "Well, first of all,"
+    },
+    {
+      "index": 13,
+      "out_start": 14.847,
+      "out_end": 15.847,
+      "words": 4,
+      "text": "I'm really just excited"
+    },
+    {
+      "index": 14,
+      "out_start": 15.867,
+      "out_end": 16.907,
+      "words": 4,
+      "text": "to share this adventure"
+    },
+    {
+      "index": 15,
+      "out_start": 16.927,
+      "out_end": 17.835,
+      "words": 2,
+      "text": "with everybody."
+    },
+    {
+      "index": 16,
+      "out_start": 17.867,
+      "out_end": 18.767,
+      "words": 4,
+      "text": "This is certainly nothing"
+    },
+    {
+      "index": 17,
+      "out_start": 18.787,
+      "out_end": 19.307,
+      "words": 4,
+      "text": "that I could have"
+    },
+    {
+      "index": 18,
+      "out_start": 19.327,
+      "out_end": 20.427,
+      "words": 4,
+      "text": "accomplished on my own"
+    },
+    {
+      "index": 19,
+      "out_start": 20.447,
+      "out_end": 21.287,
+      "words": 4,
+      "text": "and it really started"
+    },
+    {
+      "index": 20,
+      "out_start": 21.307,
+      "out_end": 23.027,
+      "words": 4,
+      "text": "back to the foundations"
+    },
+    {
+      "index": 21,
+      "out_start": 23.047,
+      "out_end": 24.267,
+      "words": 4,
+      "text": "of my childhood and"
+    },
+    {
+      "index": 22,
+      "out_start": 24.287,
+      "out_end": 25.407,
+      "words": 4,
+      "text": "my education right there"
+    },
+    {
+      "index": 23,
+      "out_start": 25.427,
+      "out_end": 26.027,
+      "words": 4,
+      "text": "in the state of"
+    },
+    {
+      "index": 24,
+      "out_start": 26.047,
+      "out_end": 26.907,
+      "words": 1,
+      "text": "Maine."
+    },
+    {
+      "index": 25,
+      "out_start": 26.927,
+      "out_end": 27.567,
+      "words": 4,
+      "text": "And I think especially"
+    },
+    {
+      "index": 26,
+      "out_start": 27.587,
+      "out_end": 28.647,
+      "words": 4,
+      "text": "for the children watching"
+    },
+    {
+      "index": 27,
+      "out_start": 28.667,
+      "out_end": 29.547,
+      "words": 4,
+      "text": "it is really too"
+    },
+    {
+      "index": 28,
+      "out_start": 29.567,
+      "out_end": 30.187,
+      "words": 1,
+      "text": "important."
+    },
+    {
+      "index": 29,
+      "out_start": 30.207,
+      "out_end": 31.747,
+      "words": 4,
+      "text": "It was very important"
+    },
+    {
+      "index": 30,
+      "out_start": 31.767,
+      "out_end": 32.987,
+      "words": 4,
+      "text": "to remember it doesn't"
+    },
+    {
+      "index": 31,
+      "out_start": 33.007,
+      "out_end": 33.687,
+      "words": 4,
+      "text": "matter where you come"
+    },
+    {
+      "index": 32,
+      "out_start": 33.707,
+      "out_end": 34.627,
+      "words": 2,
+      "text": "from or"
+    },
+    {
+      "index": 33,
+      "out_start": 34.647,
+      "out_end": 36.387,
+      "words": 4,
+      "text": "what specific aspects of"
+    },
+    {
+      "index": 34,
+      "out_start": 36.407,
+      "out_end": 37.567,
+      "words": 4,
+      "text": "your past are there."
+    },
+    {
+      "index": 35,
+      "out_start": 37.587,
+      "out_end": 38.307,
+      "words": 4,
+      "text": "You can really do"
+    },
+    {
+      "index": 36,
+      "out_start": 38.327,
+      "out_end": 39.247,
+      "words": 4,
+      "text": "whatever it is that"
+    },
+    {
+      "index": 37,
+      "out_start": 39.267,
+      "out_end": 40.067,
+      "words": 4,
+      "text": "you want, whatever it"
+    },
+    {
+      "index": 38,
+      "out_start": 40.087,
+      "out_end": 40.507,
+      "words": 4,
+      "text": "is that you set"
+    },
+    {
+      "index": 39,
+      "out_start": 40.527,
+      "out_end": 41.887,
+      "words": 4,
+      "text": "your mind to as"
+    },
+    {
+      "index": 40,
+      "out_start": 41.907,
+      "out_end": 42.547,
+      "words": 4,
+      "text": "long as you put"
+    },
+    {
+      "index": 41,
+      "out_start": 42.567,
+      "out_end": 43.587,
+      "words": 4,
+      "text": "the work in and"
+    },
+    {
+      "index": 42,
+      "out_start": 43.607,
+      "out_end": 44.627,
+      "words": 4,
+      "text": "you remain dedicated to"
+    },
+    {
+      "index": 43,
+      "out_start": 44.647,
+      "out_end": 45.547,
+      "words": 1,
+      "text": "that."
+    },
+    {
+      "index": 44,
+      "out_start": 45.577,
+      "out_end": 46.717,
+      "words": 4,
+      "text": "Okay, thanks very much."
+    },
+    {
+      "index": 45,
+      "out_start": 46.737,
+      "out_end": 47.297,
+      "words": 4,
+      "text": "Can't wait to go"
+    },
+    {
+      "index": 46,
+      "out_start": 47.317,
+      "out_end": 47.957,
+      "words": 4,
+      "text": "back to Maine after"
+    },
+    {
+      "index": 47,
+      "out_start": 47.977,
+      "out_end": 48.4,
+      "words": 1,
+      "text": "space."
+    }
+  ],
+  "measured": {
+    "before": {
+      "width": 960,
+      "height": 540,
+      "fps": 15.0,
+      "duration_s": 150.0,
+      "audio_codec": "aac"
+    },
+    "after": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 15.0,
+      "duration_s": 48.4,
+      "audio_codec": "aac"
+    },
+    "loudness_before": {
+      "lufs_integrated": -18.4,
+      "lra_lu": 8.6,
+      "true_peak_dbtp": -2.7
+    },
+    "loudness_after": {
+      "lufs_integrated": -24.3,
+      "lra_lu": 3.2,
+      "true_peak_dbtp": -8.6
+    },
+    "loudnorm_input": {
+      "input_i": "-27.41",
+      "input_tp": "-8.67",
+      "input_lra": "3.20",
+      "input_thresh": "-37.55",
+      "output_i": "-23.53",
+      "output_tp": "-2.95",
+      "output_lra": "1.80",
+      "output_thresh": "-33.67",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.77",
+      "final_pass_normalization_type": "Linear"
+    }
+  }
+}

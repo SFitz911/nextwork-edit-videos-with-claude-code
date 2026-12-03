@@ -1,0 +1,1090 @@
+{
+ "source": "refs/ref2.mp4",
+ "model": "base.en",
+ "duration": 90.0005625,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "text": "cases to incorporate something new.",
+   "words": [
+    {
+     "w": "cases",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "to",
+     "start": 0.28,
+     "end": 0.54
+    },
+    {
+     "w": "incorporate",
+     "start": 0.54,
+     "end": 1.46
+    },
+    {
+     "w": "something",
+     "start": 1.46,
+     "end": 2.1
+    },
+    {
+     "w": "new.",
+     "start": 2.1,
+     "end": 2.4
+    }
+   ]
+  },
+  {
+   "start": 2.66,
+   "end": 4.74,
+   "text": "So we've got a nice tablet interface",
+   "words": [
+    {
+     "w": "So",
+     "start": 2.66,
+     "end": 2.74
+    },
+    {
+     "w": "we've",
+     "start": 2.74,
+     "end": 3.04
+    },
+    {
+     "w": "got",
+     "start": 3.04,
+     "end": 3.14
+    },
+    {
+     "w": "a",
+     "start": 3.14,
+     "end": 3.28
+    },
+    {
+     "w": "nice",
+     "start": 3.28,
+     "end": 4.04
+    },
+    {
+     "w": "tablet",
+     "start": 4.04,
+     "end": 4.36
+    },
+    {
+     "w": "interface",
+     "start": 4.36,
+     "end": 4.74
+    }
+   ]
+  },
+  {
+   "start": 4.74,
+   "end": 6.5,
+   "text": "that we can use to keep track of things",
+   "words": [
+    {
+     "w": "that",
+     "start": 4.74,
+     "end": 5.1
+    },
+    {
+     "w": "we",
+     "start": 5.1,
+     "end": 5.22
+    },
+    {
+     "w": "can",
+     "start": 5.22,
+     "end": 5.36
+    },
+    {
+     "w": "use",
+     "start": 5.36,
+     "end": 5.56
+    },
+    {
+     "w": "to",
+     "start": 5.56,
+     "end": 5.76
+    },
+    {
+     "w": "keep",
+     "start": 5.76,
+     "end": 5.9
+    },
+    {
+     "w": "track",
+     "start": 5.9,
+     "end": 6.12
+    },
+    {
+     "w": "of",
+     "start": 6.12,
+     "end": 6.3
+    },
+    {
+     "w": "things",
+     "start": 6.3,
+     "end": 6.5
+    }
+   ]
+  },
+  {
+   "start": 6.5,
+   "end": 9.9,
+   "text": "in addition to the regular vehicle interfaces.",
+   "words": [
+    {
+     "w": "in",
+     "start": 6.5,
+     "end": 6.78
+    },
+    {
+     "w": "addition",
+     "start": 6.78,
+     "end": 6.98
+    },
+    {
+     "w": "to",
+     "start": 6.98,
+     "end": 7.36
+    },
+    {
+     "w": "the",
+     "start": 7.36,
+     "end": 8.02
+    },
+    {
+     "w": "regular",
+     "start": 8.02,
+     "end": 8.42
+    },
+    {
+     "w": "vehicle",
+     "start": 8.42,
+     "end": 8.96
+    },
+    {
+     "w": "interfaces.",
+     "start": 8.96,
+     "end": 9.9
+    }
+   ]
+  },
+  {
+   "start": 10.18,
+   "end": 12.18,
+   "text": "And so I've just been really excited to see the innovation",
+   "words": [
+    {
+     "w": "And",
+     "start": 10.18,
+     "end": 10.18
+    },
+    {
+     "w": "so",
+     "start": 10.18,
+     "end": 10.3
+    },
+    {
+     "w": "I've",
+     "start": 10.3,
+     "end": 10.46
+    },
+    {
+     "w": "just",
+     "start": 10.46,
+     "end": 10.56
+    },
+    {
+     "w": "been",
+     "start": 10.56,
+     "end": 10.76
+    },
+    {
+     "w": "really",
+     "start": 10.76,
+     "end": 10.98
+    },
+    {
+     "w": "excited",
+     "start": 10.98,
+     "end": 11.22
+    },
+    {
+     "w": "to",
+     "start": 11.22,
+     "end": 11.46
+    },
+    {
+     "w": "see",
+     "start": 11.46,
+     "end": 11.6
+    },
+    {
+     "w": "the",
+     "start": 11.6,
+     "end": 11.72
+    },
+    {
+     "w": "innovation",
+     "start": 11.72,
+     "end": 12.18
+    }
+   ]
+  },
+  {
+   "start": 12.18,
+   "end": 15.12,
+   "text": "and how quickly common place items can end up",
+   "words": [
+    {
+     "w": "and",
+     "start": 12.18,
+     "end": 12.44
+    },
+    {
+     "w": "how",
+     "start": 12.44,
+     "end": 12.58
+    },
+    {
+     "w": "quickly",
+     "start": 12.58,
+     "end": 12.8
+    },
+    {
+     "w": "common",
+     "start": 12.8,
+     "end": 13.98
+    },
+    {
+     "w": "place",
+     "start": 13.98,
+     "end": 14.28
+    },
+    {
+     "w": "items",
+     "start": 14.28,
+     "end": 14.58
+    },
+    {
+     "w": "can",
+     "start": 14.58,
+     "end": 14.82
+    },
+    {
+     "w": "end",
+     "start": 14.82,
+     "end": 14.98
+    },
+    {
+     "w": "up",
+     "start": 14.98,
+     "end": 15.12
+    }
+   ]
+  },
+  {
+   "start": 15.12,
+   "end": 16.76,
+   "text": "on board the SpaceX vehicle.",
+   "words": [
+    {
+     "w": "on",
+     "start": 15.12,
+     "end": 15.28
+    },
+    {
+     "w": "board",
+     "start": 15.28,
+     "end": 15.48
+    },
+    {
+     "w": "the",
+     "start": 15.48,
+     "end": 15.76
+    },
+    {
+     "w": "SpaceX",
+     "start": 15.76,
+     "end": 16.26
+    },
+    {
+     "w": "vehicle.",
+     "start": 16.26,
+     "end": 16.76
+    }
+   ]
+  },
+  {
+   "start": 18.32,
+   "end": 19.66,
+   "text": "Question if you can look ahead.",
+   "words": [
+    {
+     "w": "Question",
+     "start": 18.32,
+     "end": 18.8
+    },
+    {
+     "w": "if",
+     "start": 18.8,
+     "end": 19.02
+    },
+    {
+     "w": "you",
+     "start": 19.02,
+     "end": 19.08
+    },
+    {
+     "w": "can",
+     "start": 19.08,
+     "end": 19.22
+    },
+    {
+     "w": "look",
+     "start": 19.22,
+     "end": 19.36
+    },
+    {
+     "w": "ahead.",
+     "start": 19.36,
+     "end": 19.66
+    }
+   ]
+  },
+  {
+   "start": 20.32,
+   "end": 23.38,
+   "text": "On launch day, what are your emotions going to be nervous,",
+   "words": [
+    {
+     "w": "On",
+     "start": 20.32,
+     "end": 20.66
+    },
+    {
+     "w": "launch",
+     "start": 20.66,
+     "end": 20.86
+    },
+    {
+     "w": "day,",
+     "start": 20.86,
+     "end": 21.26
+    },
+    {
+     "w": "what",
+     "start": 21.54,
+     "end": 21.9
+    },
+    {
+     "w": "are",
+     "start": 21.9,
+     "end": 22.04
+    },
+    {
+     "w": "your",
+     "start": 22.04,
+     "end": 22.14
+    },
+    {
+     "w": "emotions",
+     "start": 22.14,
+     "end": 22.52
+    },
+    {
+     "w": "going",
+     "start": 22.52,
+     "end": 22.82
+    },
+    {
+     "w": "to",
+     "start": 22.82,
+     "end": 22.9
+    },
+    {
+     "w": "be",
+     "start": 22.9,
+     "end": 23.04
+    },
+    {
+     "w": "nervous,",
+     "start": 23.04,
+     "end": 23.38
+    }
+   ]
+  },
+  {
+   "start": 23.62,
+   "end": 25.58,
+   "text": "excited, how do you think you're feeling?",
+   "words": [
+    {
+     "w": "excited,",
+     "start": 23.62,
+     "end": 23.9
+    },
+    {
+     "w": "how",
+     "start": 24.76,
+     "end": 24.82
+    },
+    {
+     "w": "do",
+     "start": 24.82,
+     "end": 24.94
+    },
+    {
+     "w": "you",
+     "start": 24.94,
+     "end": 24.96
+    },
+    {
+     "w": "think",
+     "start": 24.96,
+     "end": 25.14
+    },
+    {
+     "w": "you're",
+     "start": 25.14,
+     "end": 25.3
+    },
+    {
+     "w": "feeling?",
+     "start": 25.3,
+     "end": 25.58
+    }
+   ]
+  },
+  {
+   "start": 25.58,
+   "end": 55.56,
+   "text": "I think that I've answered this question several times.",
+   "words": [
+    {
+     "w": "I",
+     "start": 25.58,
+     "end": 26.4
+    },
+    {
+     "w": "think",
+     "start": 26.4,
+     "end": 55.56
+    },
+    {
+     "w": "that",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "I've",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "answered",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "this",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "question",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "several",
+     "start": 55.56,
+     "end": 55.56
+    },
+    {
+     "w": "times.",
+     "start": 55.56,
+     "end": 55.56
+    }
+   ]
+  },
+  {
+   "start": 55.58,
+   "end": 57.08,
+   "text": "I'm most afraid of making a mistake",
+   "words": [
+    {
+     "w": "I'm",
+     "start": 55.58,
+     "end": 55.64
+    },
+    {
+     "w": "most",
+     "start": 55.64,
+     "end": 55.76
+    },
+    {
+     "w": "afraid",
+     "start": 55.76,
+     "end": 56.16
+    },
+    {
+     "w": "of",
+     "start": 56.16,
+     "end": 56.4
+    },
+    {
+     "w": "making",
+     "start": 56.4,
+     "end": 56.6
+    },
+    {
+     "w": "a",
+     "start": 56.6,
+     "end": 56.82
+    },
+    {
+     "w": "mistake",
+     "start": 56.82,
+     "end": 57.08
+    }
+   ]
+  },
+  {
+   "start": 57.08,
+   "end": 61.4,
+   "text": "and kind of taking away the progress",
+   "words": [
+    {
+     "w": "and",
+     "start": 57.08,
+     "end": 57.48
+    },
+    {
+     "w": "kind",
+     "start": 57.48,
+     "end": 59.04
+    },
+    {
+     "w": "of",
+     "start": 59.04,
+     "end": 59.14
+    },
+    {
+     "w": "taking",
+     "start": 59.14,
+     "end": 59.3
+    },
+    {
+     "w": "away",
+     "start": 59.3,
+     "end": 59.66
+    },
+    {
+     "w": "the",
+     "start": 59.66,
+     "end": 60.04
+    },
+    {
+     "w": "progress",
+     "start": 60.04,
+     "end": 61.4
+    }
+   ]
+  },
+  {
+   "start": 61.4,
+   "end": 63.34,
+   "text": "or the success of the mission from the folks",
+   "words": [
+    {
+     "w": "or",
+     "start": 61.4,
+     "end": 61.72
+    },
+    {
+     "w": "the",
+     "start": 61.72,
+     "end": 61.9
+    },
+    {
+     "w": "success",
+     "start": 61.9,
+     "end": 62.16
+    },
+    {
+     "w": "of",
+     "start": 62.16,
+     "end": 62.4
+    },
+    {
+     "w": "the",
+     "start": 62.4,
+     "end": 62.48
+    },
+    {
+     "w": "mission",
+     "start": 62.48,
+     "end": 62.78
+    },
+    {
+     "w": "from",
+     "start": 62.78,
+     "end": 63.04
+    },
+    {
+     "w": "the",
+     "start": 63.04,
+     "end": 63.18
+    },
+    {
+     "w": "folks",
+     "start": 63.18,
+     "end": 63.34
+    }
+   ]
+  },
+  {
+   "start": 63.34,
+   "end": 64.9,
+   "text": "that have worked so hard to make it possible.",
+   "words": [
+    {
+     "w": "that",
+     "start": 63.34,
+     "end": 63.6
+    },
+    {
+     "w": "have",
+     "start": 63.6,
+     "end": 63.7
+    },
+    {
+     "w": "worked",
+     "start": 63.7,
+     "end": 63.8
+    },
+    {
+     "w": "so",
+     "start": 63.8,
+     "end": 64.0
+    },
+    {
+     "w": "hard",
+     "start": 64.0,
+     "end": 64.22
+    },
+    {
+     "w": "to",
+     "start": 64.22,
+     "end": 64.36
+    },
+    {
+     "w": "make",
+     "start": 64.36,
+     "end": 64.52
+    },
+    {
+     "w": "it",
+     "start": 64.52,
+     "end": 64.66
+    },
+    {
+     "w": "possible.",
+     "start": 64.66,
+     "end": 64.9
+    }
+   ]
+  },
+  {
+   "start": 65.4,
+   "end": 69.52,
+   "text": "And so I really expect maybe a tNVIDIA nervousness,",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.4,
+     "end": 65.4
+    },
+    {
+     "w": "so",
+     "start": 65.4,
+     "end": 65.66
+    },
+    {
+     "w": "I",
+     "start": 65.66,
+     "end": 66.38
+    },
+    {
+     "w": "really",
+     "start": 66.38,
+     "end": 66.9
+    },
+    {
+     "w": "expect",
+     "start": 66.9,
+     "end": 67.22
+    },
+    {
+     "w": "maybe",
+     "start": 67.22,
+     "end": 67.92
+    },
+    {
+     "w": "a",
+     "start": 67.92,
+     "end": 68.24
+    },
+    {
+     "w": "tNVIDIA",
+     "start": 68.24,
+     "end": 68.48
+    },
+    {
+     "w": "nervousness,",
+     "start": 68.48,
+     "end": 69.52
+    }
+   ]
+  },
+  {
+   "start": 69.72,
+   "end": 72.68,
+   "text": "but it's really going to be dominated by that",
+   "words": [
+    {
+     "w": "but",
+     "start": 69.72,
+     "end": 69.74
+    },
+    {
+     "w": "it's",
+     "start": 69.74,
+     "end": 70.04
+    },
+    {
+     "w": "really",
+     "start": 70.04,
+     "end": 70.3
+    },
+    {
+     "w": "going",
+     "start": 70.3,
+     "end": 70.5
+    },
+    {
+     "w": "to",
+     "start": 70.5,
+     "end": 70.6
+    },
+    {
+     "w": "be",
+     "start": 70.6,
+     "end": 70.72
+    },
+    {
+     "w": "dominated",
+     "start": 70.72,
+     "end": 72.2
+    },
+    {
+     "w": "by",
+     "start": 72.2,
+     "end": 72.52
+    },
+    {
+     "w": "that",
+     "start": 72.52,
+     "end": 72.68
+    }
+   ]
+  },
+  {
+   "start": 73.32,
+   "end": 75.64,
+   "text": "precise focus on everything that's in front of us",
+   "words": [
+    {
+     "w": "precise",
+     "start": 73.32,
+     "end": 73.56
+    },
+    {
+     "w": "focus",
+     "start": 73.56,
+     "end": 74.06
+    },
+    {
+     "w": "on",
+     "start": 74.06,
+     "end": 74.36
+    },
+    {
+     "w": "everything",
+     "start": 74.36,
+     "end": 74.8
+    },
+    {
+     "w": "that's",
+     "start": 74.8,
+     "end": 75.14
+    },
+    {
+     "w": "in",
+     "start": 75.14,
+     "end": 75.24
+    },
+    {
+     "w": "front",
+     "start": 75.24,
+     "end": 75.38
+    },
+    {
+     "w": "of",
+     "start": 75.38,
+     "end": 75.54
+    },
+    {
+     "w": "us",
+     "start": 75.54,
+     "end": 75.64
+    }
+   ]
+  },
+  {
+   "start": 75.64,
+   "end": 77.36,
+   "text": "to pull off a mission like this.",
+   "words": [
+    {
+     "w": "to",
+     "start": 75.64,
+     "end": 75.8
+    },
+    {
+     "w": "pull",
+     "start": 75.8,
+     "end": 76.0
+    },
+    {
+     "w": "off",
+     "start": 76.0,
+     "end": 76.24
+    },
+    {
+     "w": "a",
+     "start": 76.24,
+     "end": 76.36
+    },
+    {
+     "w": "mission",
+     "start": 76.36,
+     "end": 76.98
+    },
+    {
+     "w": "like",
+     "start": 76.98,
+     "end": 77.18
+    },
+    {
+     "w": "this.",
+     "start": 77.18,
+     "end": 77.36
+    }
+   ]
+  },
+  {
+   "start": 78.2,
+   "end": 79.98,
+   "text": "And my clock is ticking out.",
+   "words": [
+    {
+     "w": "And",
+     "start": 78.2,
+     "end": 78.68
+    },
+    {
+     "w": "my",
+     "start": 78.68,
+     "end": 79.0
+    },
+    {
+     "w": "clock",
+     "start": 79.0,
+     "end": 79.26
+    },
+    {
+     "w": "is",
+     "start": 79.26,
+     "end": 79.48
+    },
+    {
+     "w": "ticking",
+     "start": 79.48,
+     "end": 79.74
+    },
+    {
+     "w": "out.",
+     "start": 79.74,
+     "end": 79.98
+    }
+   ]
+  },
+  {
+   "start": 80.34,
+   "end": 81.58,
+   "text": "I think I got time for one more.",
+   "words": [
+    {
+     "w": "I",
+     "start": 80.34,
+     "end": 80.44
+    },
+    {
+     "w": "think",
+     "start": 80.44,
+     "end": 80.58
+    },
+    {
+     "w": "I",
+     "start": 80.58,
+     "end": 80.7
+    },
+    {
+     "w": "got",
+     "start": 80.7,
+     "end": 80.8
+    },
+    {
+     "w": "time",
+     "start": 80.8,
+     "end": 80.98
+    },
+    {
+     "w": "for",
+     "start": 80.98,
+     "end": 81.2
+    },
+    {
+     "w": "one",
+     "start": 81.2,
+     "end": 81.36
+    },
+    {
+     "w": "more.",
+     "start": 81.36,
+     "end": 81.58
+    }
+   ]
+  },
+  {
+   "start": 82.44,
+   "end": 84.26,
+   "text": "You touched on the work with SpaceX",
+   "words": [
+    {
+     "w": "You",
+     "start": 82.44,
+     "end": 82.74
+    },
+    {
+     "w": "touched",
+     "start": 82.74,
+     "end": 83.2
+    },
+    {
+     "w": "on",
+     "start": 83.2,
+     "end": 83.46
+    },
+    {
+     "w": "the",
+     "start": 83.46,
+     "end": 83.58
+    },
+    {
+     "w": "work",
+     "start": 83.58,
+     "end": 83.76
+    },
+    {
+     "w": "with",
+     "start": 83.76,
+     "end": 83.94
+    },
+    {
+     "w": "SpaceX",
+     "start": 83.94,
+     "end": 84.26
+    }
+   ]
+  },
+  {
+   "start": 85.04,
+   "end": 87.12,
+   "text": "and how that's different than just,",
+   "words": [
+    {
+     "w": "and",
+     "start": 85.04,
+     "end": 85.34
+    },
+    {
+     "w": "how",
+     "start": 85.34,
+     "end": 85.66
+    },
+    {
+     "w": "that's",
+     "start": 85.66,
+     "end": 85.96
+    },
+    {
+     "w": "different",
+     "start": 85.96,
+     "end": 86.3
+    },
+    {
+     "w": "than",
+     "start": 86.3,
+     "end": 86.62
+    },
+    {
+     "w": "just,",
+     "start": 86.62,
+     "end": 87.12
+    }
+   ]
+  },
+  {
+   "start": 88.83,
+   "end": 89.79,
+   "text": "how is that different?",
+   "words": [
+    {
+     "w": "how",
+     "start": 88.83,
+     "end": 89.09
+    },
+    {
+     "w": "is",
+     "start": 89.09,
+     "end": 89.29
+    },
+    {
+     "w": "that",
+     "start": 89.29,
+     "end": 89.49
+    },
+    {
+     "w": "different?",
+     "start": 89.49,
+     "end": 89.79
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,62,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,3,10,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:02.49,Default,,0,0,0,,Many people across the
+Dialogue: 0,0:00:02.51,0:00:03.41,Default,,0,0,0,,US and especially here
+Dialogue: 0,0:00:03.43,0:00:04.31,Default,,0,0,0,,in Maine
+Dialogue: 0,0:00:04.33,0:00:05.79,Default,,0,0,0,,watching as you're going
+Dialogue: 0,0:00:05.81,0:00:06.47,Default,,0,0,0,,through this experience.
+Dialogue: 0,0:00:06.49,0:00:07.11,Default,,0,0,0,,Do you have any
+Dialogue: 0,0:00:07.13,0:00:08.51,Default,,0,0,0,,message in
+Dialogue: 0,0:00:08.53,0:00:10.15,Default,,0,0,0,,particular for your
+Dialogue: 0,0:00:10.17,0:00:11.11,Default,,0,0,0,,fellow mainers and the
+Dialogue: 0,0:00:11.13,0:00:12.29,Default,,0,0,0,,children especially who will
+Dialogue: 0,0:00:12.31,0:00:13.22,Default,,0,0,0,,be watching?
+Dialogue: 0,0:00:13.83,0:00:14.83,Default,,0,0,0,,Well, first of all,
+Dialogue: 0,0:00:14.85,0:00:15.85,Default,,0,0,0,,I'm really just excited
+Dialogue: 0,0:00:15.87,0:00:16.91,Default,,0,0,0,,to share this adventure
+Dialogue: 0,0:00:16.93,0:00:17.84,Default,,0,0,0,,with everybody.
+Dialogue: 0,0:00:17.87,0:00:18.77,Default,,0,0,0,,This is certainly nothing
+Dialogue: 0,0:00:18.79,0:00:19.31,Default,,0,0,0,,that I could have
+Dialogue: 0,0:00:19.33,0:00:20.43,Default,,0,0,0,,accomplished on my own
+Dialogue: 0,0:00:20.45,0:00:21.29,Default,,0,0,0,,and it really started
+Dialogue: 0,0:00:21.31,0:00:23.03,Default,,0,0,0,,back to the foundations
+Dialogue: 0,0:00:23.05,0:00:24.27,Default,,0,0,0,,of my childhood and
+Dialogue: 0,0:00:24.29,0:00:25.41,Default,,0,0,0,,my education right there
+Dialogue: 0,0:00:25.43,0:00:26.03,Default,,0,0,0,,in the state of
+Dialogue: 0,0:00:26.05,0:00:26.91,Default,,0,0,0,,Maine.
+Dialogue: 0,0:00:26.93,0:00:27.57,Default,,0,0,0,,And I think especially
+Dialogue: 0,0:00:27.59,0:00:28.65,Default,,0,0,0,,for the children watching
+Dialogue: 0,0:00:28.67,0:00:29.55,Default,,0,0,0,,it is really too
+Dialogue: 0,0:00:29.57,0:00:30.19,Default,,0,0,0,,important.
+Dialogue: 0,0:00:30.21,0:00:31.75,Default,,0,0,0,,It was very important
+Dialogue: 0,0:00:31.77,0:00:32.99,Default,,0,0,0,,to remember it doesn't
+Dialogue: 0,0:00:33.01,0:00:33.69,Default,,0,0,0,,matter where you come
+Dialogue: 0,0:00:33.71,0:00:34.63,Default,,0,0,0,,from or
+Dialogue: 0,0:00:34.65,0:00:36.39,Default,,0,0,0,,what specific aspects of
+Dialogue: 0,0:00:36.41,0:00:37.57,Default,,0,0,0,,your past are there.
+Dialogue: 0,0:00:37.59,0:00:38.31,Default,,0,0,0,,You can really do
+Dialogue: 0,0:00:38.33,0:00:39.25,Default,,0,0,0,,whatever it is that
+Dialogue: 0,0:00:39.27,0:00:40.07,Default,,0,0,0,,you want, whatever it
+Dialogue: 0,0:00:40.09,0:00:40.51,Default,,0,0,0,,is that you set
+Dialogue: 0,0:00:40.53,0:00:41.89,Default,,0,0,0,,your mind to as
+Dialogue: 0,0:00:41.91,0:00:42.55,Default,,0,0,0,,long as you put
+Dialogue: 0,0:00:42.57,0:00:43.59,Default,,0,0,0,,the work in and
+Dialogue: 0,0:00:43.61,0:00:44.63,Default,,0,0,0,,you remain dedicated to
+Dialogue: 0,0:00:44.65,0:00:45.55,Default,,0,0,0,,that.
+Dialogue: 0,0:00:45.58,0:00:46.72,Default,,0,0,0,,Okay, thanks very much.
+Dialogue: 0,0:00:46.74,0:00:47.30,Default,,0,0,0,,Can't wait to go
+Dialogue: 0,0:00:47.32,0:00:47.96,Default,,0,0,0,,back to Maine after
+Dialogue: 0,0:00:47.98,0:00:48.40,Default,,0,0,0,,space.
